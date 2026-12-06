@@ -4,6 +4,7 @@
             "apkSizeBytes": 252476,
             "description": "ZiiJhayHatch opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. ZiiJhayHatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
             "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.4/ZiiJhayHatch.apk",
+            "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhayhatch.png",
             "id": "ziijhayhatch",
             "minAndroid": "8.0",
             "name": "ZiiJhayHatch",
@@ -15,13 +16,13 @@
             "sha256": "0438b19d8db049668ea9c748c128a2b3367fb3a8185fa02e3ef1888219afeb19",
             "tagline": "Open big ZIP files, even with almost no free space.",
             "tutorial": [
-                "Open ZiiJhayHatch. If you want to browse your folders inside the app, tap Allow on the file-access screen \u2014 or skip it and use the normal file picker.",
+                "Open ZiiJhayHatch. If you want to browse your folders inside the app, tap Allow on the file-access screen — or skip it and use the normal file picker.",
                 "Tap Choose a ZIP File and pick the ZIP you want to open.",
                 "Look at the list of what is inside, and at the line that says how much free space you need. It is only as big as the largest file inside.",
                 "Choose where the files should go, then tap Start.",
                 "You can leave the app while it works. The progress stays in the notification and in the small bar at the bottom of the app.",
                 "When it is done, tap Open Folder on the Done screen to see your files.",
-                "One thing to know: while it opens, the ZIP itself slowly shrinks and is used up \u2014 that is how it saves space. If you want to keep the ZIP, turn on Keep my ZIP before you start."
+                "One thing to know: while it opens, the ZIP itself slowly shrinks and is used up — that is how it saves space. If you want to keep the ZIP, turn on Keep my ZIP before you start."
             ],
             "versionCode": 4,
             "versionName": "0.4",
@@ -36,8 +37,9 @@
         },
         {
             "apkSizeBytes": 252480,
-            "description": "ZiiJhayPack takes a game's files \u2014 the big folders inside Android/data and Android/obb \u2014 and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, ZiiJhayPack puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
+            "description": "ZiiJhayPack takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, ZiiJhayPack puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
             "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.4/ZiiJhayPack.apk",
+            "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhaypack.png",
             "id": "ziijhaypack",
             "minAndroid": "8.0",
             "name": "ZiiJhayPack",
@@ -51,15 +53,15 @@
                 "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-6.png"
             ],
             "sha256": "cbb8fdcd7717c6f926ef225e56746b75a27009a34f2e9a76e97b584a0ad5b296",
-            "tagline": "Pack a game's files into one shareable file \u2014 no re-downloading.",
+            "tagline": "Pack a game's files into one shareable file — no re-downloading.",
             "tutorial": [
                 "Open ZiiJhayPack and tap Pack.",
                 "Choose how the app may reach the game folders: Root if your phone is rooted, Shizuku if you use the Shizuku app, or Folder grant. A short guide inside the app walks you through the one you pick.",
                 "Pick the game from the list. Only apps that really have data or obb files are shown.",
                 "Choose what to pack: the OBB files, the Data files, or both. Give the pack a name, choose where to save it, then tap Pack. The app checks every file when it is done.",
                 "Share the pack file, or keep it as your backup.",
-                "To put the files back, open the Restore tab and pick the pack. If the pack was made for a different version of the game, the app warns you first \u2014 read it before you tap Restore anyway.",
-                "For files that are already there, choose Replace or Skip \u2014 or Replace all and let it finish on its own."
+                "To put the files back, open the Restore tab and pick the pack. If the pack was made for a different version of the game, the app warns you first — read it before you tap Restore anyway.",
+                "For files that are already there, choose Replace or Skip — or Replace all and let it finish on its own."
             ],
             "versionCode": 4,
             "versionName": "0.4",
@@ -69,13 +71,14 @@
                 "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
                 "Every file in a pack is checked with a fingerprint (SHA-256), so a broken or half-downloaded pack is caught before it touches your game.",
                 "Newer Android hides the game folders from normal apps. ZiiJhayPack can reach them with root or Shizuku, and shows you a step-by-step guide inside the app.",
-                "Before it restores over your current files, it can back them up first \u2014 and if a pack was made for a different version of the game, it warns you."
+                "Before it restores over your current files, it can back them up first — and if a pack was made for a different version of the game, it warns you."
             ]
         },
         {
-            "apkSizeBytes": 158708,
-            "description": "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date \u2014 when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.7/ZiiJhayHub.apk",
+            "apkSizeBytes": 163028,
+            "description": "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
+            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.8/ZiiJhayHub.apk",
+            "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhayhub.png",
             "id": "ziijhayhub",
             "minAndroid": "8.0",
             "name": "ZiiJhay Hub",
@@ -86,28 +89,29 @@
                 "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-3.png",
                 "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-4.png"
             ],
-            "sha256": "f736ad3396ce0a459fd1b47e3318856be9d2ca0d8476b9c4582087088138dc86",
+            "sha256": "1654dfa969a2e1ca35284f9fb883718a34b01e2c58fb76092a59175070a5b24e",
             "tagline": "All of ZiiJhay's apps in one place.",
             "tutorial": [
                 "Open ZiiJhay Hub and browse the app list.",
                 "Tap an app to read what it is for and how to use it.",
                 "Tap Install to download the app, or Open if you already have it.",
-                "When an update is ready, the app shows an Update found card \u2014 tap Download and install, or Skip for now."
+                "When an update is ready, the app shows an Update found card — tap Download and install, or Skip for now."
             ],
-            "versionCode": 7,
-            "versionName": "0.7",
+            "versionCode": 8,
+            "versionName": "0.8",
             "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.5/ZiiJhayHub_Ad.mp4",
-            "whatsNew": "Our GitHub home has a new name: ziijhayvfx. This update points the Hub at the new address, so your app list, downloads and update checks keep working.",
+            "whatsNew": "Added Gx Galaxy (in development) — Carl's own game space app joins the Hub as an early build, free to try. Its page, icon and download are all in place.",
             "why": [
                 "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
                 "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
-                "New apps appear in the Hub automatically \u2014 no need to hunt for links."
+                "New apps appear in the Hub automatically — no need to hunt for links."
             ]
         },
         {
             "apkSizeBytes": 170426,
-            "description": "K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely \u2014 no background work, no battery drain \u2014 until you open them again. Every app carries a plain label \u2014 Recommended, No need to hibernate, or Hibernated \u2014 so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
+            "description": "K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
             "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.5/KTaskZJ.apk",
+            "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ktaskzj.png",
             "id": "ktaskzj",
             "minAndroid": "8.0",
             "name": "K-Task ZJ",
@@ -122,10 +126,10 @@
             "tutorial": [
                 "Open K-Task ZJ and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
                 "Look at the Apps tab. Apps labelled Recommended are the ones worth sleeping; apps labelled Hibernated are already asleep.",
-                "Tap the switch on each app you want to sleep \u2014 or tap Select all \u2014 then tap Hibernate in the bar at the bottom.",
+                "Tap the switch on each app you want to sleep — or tap Select all — then tap Hibernate in the bar at the bottom.",
                 "In No root mode, your screen flips through the apps' settings pages by itself. Please do not touch the phone until it finishes.",
                 "To wake an app, just open it like normal. A slept app stays asleep until you do.",
-                "Long-press an app to mark it Safe so it is never slept, or to Kill it \u2014 Kill also removes it from Recents on Root and Shizuku."
+                "Long-press an app to mark it Safe so it is never slept, or to Kill it — Kill also removes it from Recents on Root and Shizuku."
             ],
             "versionCode": 5,
             "versionName": "0.5",
@@ -133,12 +137,41 @@
             "whatsNew": "Our GitHub home has a new name: ziijhayvfx. This update points K-Task ZJ at the new address, so update checks keep working.",
             "why": [
                 "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
-                "No root needed: on a normal phone, K-Task ZJ opens each app's settings page and taps Force stop for you, one app at a time \u2014 the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
-                "Honest labels for every app \u2014 Recommended, No need to hibernate, or Hibernated \u2014 read from what your phone itself reports, never guessed. With Root or Shizuku it also shows how much memory each running app is using.",
-                "A Safe list keeps the apps you choose \u2014 your launcher, clock and messaging apps \u2014 from ever being put to sleep by accident."
+                "No root needed: on a normal phone, K-Task ZJ opens each app's settings page and taps Force stop for you, one app at a time — the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
+                "Honest labels for every app — Recommended, No need to hibernate, or Hibernated — read from what your phone itself reports, never guessed. With Root or Shizuku it also shows how much memory each running app is using.",
+                "A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident."
+            ]
+        },
+        {
+            "apkSizeBytes": 26313289,
+            "description": "In development — early build, free to try. Gx Galaxy is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. The few things a phone simply cannot do are stated plainly in the app instead of being faked. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
+            "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.11/GxGalaxy.apk",
+            "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/gxgalaxy.png",
+            "id": "gxgalaxy",
+            "minAndroid": "8.0",
+            "name": "Gx Galaxy",
+            "package": "com.cjd.gxgalaxy",
+            "screenshots": [],
+            "sha256": "b696f8ff0715c50ea2b4db74900fa6dcd9b7000d137fecd8ef7f6edcabae65ca",
+            "tagline": "Your own game space: boost, an in-game bar, and a console lobby. In development — early build, free to try.",
+            "tutorial": [
+                "Open Gx Galaxy and finish the short setup: your player name, the way in (no root, Shizuku, or root), and the permissions — each one says what it is for.",
+                "Add your games in the Games tab, or pick from the games the app finds on your phone.",
+                "In the Lobby, pick a game and tap BOOST & PLAY. The launch sequence shows each step as it really happens.",
+                "In the game, open the bar from the floating icon or your edge swipe: the crosshair, chips, tools and panels are all there.",
+                "After playing, check the Results and Career pages for your FPS, playtime and achievements."
+            ],
+            "versionCode": 11,
+            "versionName": "0.11",
+            "whatsNew": "First public build of Gx Galaxy — in development, free to try. The console lobby, Boost & Play, the in-game bar, the Career page and achievements are all in. Some features need Shizuku or root, and polish is ongoing.",
+            "why": [
+                "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
+                "Tools while you play: an in-game bar and panels with a crosshair, FPS results with 1% and 5% lows, a Hunt Mode lens, recording and screenshots, and a mini companion who greets you by name.",
+                "Honest on every phone: no root, Shizuku and root each unlock what they truly can, and anything the platform cannot do is labelled as such — never faked.",
+                "Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone."
             ]
         }
     ],
-    "catalogueVersion": 3,
-    "updated": "2026-12-06"
+    "catalogueVersion": 4,
+    "updated": "2026-12-07"
 }
