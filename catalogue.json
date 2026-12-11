@@ -26,7 +26,7 @@
       ],
       "versionCode": 7,
       "versionName": "0.7",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4",
       "whatsNew": "New icon: the family's mini mascot now stars on your home screen, with her Hatch egg badge. Same app, same features — your settings stay.",
       "why": [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
@@ -65,7 +65,7 @@
       ],
       "versionCode": 7,
       "versionName": "0.7",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4",
       "whatsNew": "New icon: the family's mini mascot now stars on your home screen, with her Pack box badge. Same app, same features — your packs and settings stay.",
       "why": [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
@@ -99,7 +99,7 @@
       ],
       "versionCode": 14,
       "versionName": "0.14",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4",
       "whatsNew": "Fixed stale app icons: K-Task, Hatch, Pack, Dupe and CJ Hub now show their new mini-mascot icons everywhere in the Hub. Same app otherwise — your settings stay.",
       "why": [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
@@ -133,7 +133,7 @@
       ],
       "versionCode": 8,
       "versionName": "0.8",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTask_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4",
       "whatsNew": "New name, same app: K-Task ZJ is now K-Task by CJVFX, with a brand-new icon starring the family's mini mascot and her moon badge. Your settings and Safe list stay.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
@@ -194,7 +194,7 @@
       ],
       "versionCode": 11,
       "versionName": "0.11",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4",
       "whatsNew": "New icon: the family's mini mascot now stars on your home screen, with her twin-cards badge. Same safe exact-copy rules — nothing else changed.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
@@ -225,7 +225,7 @@
       ],
       "versionCode": 11,
       "versionName": "0.11",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.11/Wake_Ad.mp4",
       "whatsNew": "Smooth map zoom: pinch in and out continuously like Google Maps — no more black screen or loading grid. Tiles crossfade as sharper ones load, and double-tap or the new +/- buttons zoom smoothly.",
       "why": [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
@@ -235,6 +235,6 @@
       ]
     }
   ],
-  "catalogueVersion": 18,
+  "catalogueVersion": 19,
   "updated": "2026-12-11"
 }
