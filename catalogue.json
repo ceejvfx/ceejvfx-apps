@@ -193,6 +193,7 @@
       ],
       "versionCode": 9,
       "versionName": "0.9",
+      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.9/ZiiJHayDupe_Ad.mp4",
       "whatsNew": "Safer matching: only the same file counts as a duplicate — identical size, identical contents, and the same name. Identical contents under different names (icon-pack backups, app assets) are no longer grouped or marked, and hidden folders are skipped by default.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
@@ -202,6 +203,6 @@
       ]
     }
   ],
-  "catalogueVersion": 8,
+  "catalogueVersion": 9,
   "updated": "2026-12-11"
 }
