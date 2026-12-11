@@ -58,17 +58,17 @@ Why you need it:
 
 ---
 
-## <img src="images/ktaskzj.png" alt="K-Task ZJ icon" width="48"> K-Task ZJ
+## <img src="images/ktask.png" alt="K-Task by CJVFX icon" width="48"> K-Task by CJVFX
 
-<p align="center"><img src="images/ktask-banner.png" alt="K-Task ZJ banner" width="100%"></p>
+<p align="center"><img src="images/ktask-banner.png" alt="K-Task by CJVFX banner" width="100%"></p>
 
 **Put background apps to sleep and keep your phone fast.**
 
-K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping.
+K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping.
 
 Why you need it:
 - Apps that keep running in the background drain your battery and eat your memory; sleeping them stops all of that until you open them again
-- No root needed: on a normal phone, K-Task ZJ opens each app's settings page and taps Force stop for you, one app at a time. Root and Shizuku work too, and are faster
+- No root needed: on a normal phone, K-Task opens each app's settings page and taps Force stop for you, one app at a time. Root and Shizuku work too, and are faster
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
