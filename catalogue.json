@@ -171,8 +171,37 @@
         "Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone."
       ],
       "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy_Ad.mp4"
+    },
+    {
+      "apkSizeBytes": 708907,
+      "description": "ZiiJHayDupe finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
+      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.8/ZiiJHayDupe.apk",
+      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhaydupe.png",
+      "id": "ziijhaydupe",
+      "minAndroid": "8.0",
+      "name": "ZiiJHayDupe",
+      "package": "com.cjd.ziijhaydupe",
+      "screenshots": [],
+      "sha256": "e5328e43edeb449910e1106b3563b4bf033aa2de75e96113343592a037874d7f",
+      "tagline": "Find exact copies of the same file and remove the extras safely.",
+      "tutorial": [
+        "Open ZiiJHayDupe and choose the way in: Normal if your phone is not rooted, Shizuku if you use the Shizuku app, or Root if your phone is rooted. Normal mode is enough for most phones.",
+        "Tap Scan. The app looks through your music, photos, videos and downloads — and any folder you pick. You can leave the app while it works; the progress stays in the notification.",
+        "Look at the groups it finds. Each group is copies of exactly the same file, and one copy is suggested to keep — usually the one with the cleanest name.",
+        "Check the copies marked for removal, then tap Remove. One copy in every group always stays. In Normal mode on Android 11 and up, removed files go to the system trash first; in Shizuku and Root modes removal is permanent, so review carefully.",
+        "To tidy file names, open the Clean names tab: it previews old name to new name (\"27. You Don't Know Me.mp3\" becomes \"You Don't Know Me.mp3\"), you tick the ones you want, and collisions are skipped and flagged — nothing is ever overwritten."
+      ],
+      "versionCode": 8,
+      "versionName": "0.8",
+      "whatsNew": "First public release! ZiiJHayDupe finds exact copies of the same file — even with different names like \"1. Example.mp3\" — and removes the extras safely, with Normal, Shizuku and Root modes, progress notifications while you use other apps, and a Clean names tab that batch-removes track numbers with a preview.",
+      "why": [
+        "Copies pile up quietly: the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
+        "Safe by design: only files with identical size and identical contents are marked. Different songs that share a name are different files and are never touched, and one copy in every group always stays.",
+        "No root needed: Normal mode scans your music, photos, videos and downloads on any phone, and removed files go to the system trash first on Android 11 and up. Shizuku and Root modes can reach more of the storage — there, removal is permanent, and the app says so plainly.",
+        "Clean names fixes messy downloads in bulk: track numbers and copy marks are stripped with a preview and per-file checkboxes, and anything that would collide is skipped, never overwritten."
+      ]
     }
   ],
-  "catalogueVersion": 5,
-  "updated": "2026-12-07"
+  "catalogueVersion": 6,
+  "updated": "2026-12-11"
 }
