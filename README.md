@@ -12,17 +12,17 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 ---
 
-## <img src="images/cjhub.png" alt="CJ Hub icon" width="48"> CJ Hub
+## <img src="images/cjhub-v2.png" alt="CJ Hub icon" width="48"> CJ Hub
 
 **All of CJVFX's apps in one place.**
 
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.13/CJHub.apk)** · v0.13 · ~525 KB · Android 8.0+
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub.apk)** · v0.14 · ~545 KB · Android 8.0+
 
 ---
 
-## <img src="images/hatch.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
+## <img src="images/hatch-v2.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
 
 <p align="center"><img src="images/hatch-banner.png" alt="Hatch by CJVFX banner" width="100%"></p>
 
@@ -40,7 +40,7 @@ Why you need it:
 
 ---
 
-## <img src="images/pack.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
+## <img src="images/pack-v2.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
 
 <p align="center"><img src="images/pack-banner.png" alt="Pack by CJVFX banner" width="100%"></p>
 
@@ -58,7 +58,7 @@ Why you need it:
 
 ---
 
-## <img src="images/ktask.png" alt="K-Task by CJVFX icon" width="48"> K-Task by CJVFX
+## <img src="images/ktask-v2.png" alt="K-Task by CJVFX icon" width="48"> K-Task by CJVFX
 
 <p align="center"><img src="images/ktask-banner.png" alt="K-Task by CJVFX banner" width="100%"></p>
 
@@ -94,7 +94,7 @@ Why you need it:
 
 ---
 
-## <img src="images/dupe.png" alt="Dupe by CJVFX icon" width="48"> Dupe by CJVFX
+## <img src="images/dupe-v2.png" alt="Dupe by CJVFX icon" width="48"> Dupe by CJVFX
 
 <p align="center"><img src="images/dupe-banner.png" alt="Dupe by CJVFX banner" width="100%"></p>
 
