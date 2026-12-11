@@ -54,6 +54,23 @@ Why you need it:
 
 ---
 
+## <img src="images/ziijhaydupe.png" alt="ZiiJHayDupe icon" width="48"> ZiiJHayDupe
+
+**Find exact copies of the same file and remove the extras safely.**
+
+ZiiJHayDupe finds copies of the same file on your phone — even when one is called "1. Example.mp3" and the other "Example.mp3" — and removes the extra copies. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked.
+
+Why you need it:
+- Copies pile up quietly — the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names
+- Safe by design: one copy in every group always stays, you review before anything is removed, and in Normal mode on Android 11 and up removed files go to the system trash first
+- Works three ways — Normal (no root), Shizuku, or Root. In Shizuku and Root modes removal is permanent (no trash), and the app says so plainly
+- Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
+- Scans and removals keep running in the background with a progress notification while you use other apps
+
+**[Download ZiiJHayDupe.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.8/ZiiJHayDupe.apk)** · v0.8 · ~692 KB · Android 8.0+
+
+---
+
 ## How installing works
 
 1. Tap a **Download** link above and save the `.apk` file.
