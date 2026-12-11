@@ -90,7 +90,7 @@ Why you need it:
 
 **Find exact copies of the same file and remove the extras safely.**
 
-ZiiJHayDupe finds copies of the same file on your phone — even when one is called "1. Example.mp3" and the other "Example.mp3" — and removes the extra copies. Only exact copies count: the size and the contents must be identical, whatever the files are called, so different songs that share a name are never marked.
+ZiiJHayDupe finds copies of the same file on your phone — even when one is called "1. Example.mp3" and the other "Example.mp3" — and removes the extra copies. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone.
 
 Why you need it:
 - Copies pile up quietly — the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names
@@ -99,7 +99,7 @@ Why you need it:
 - Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
 - Scans and removals keep running in the background with a progress notification while you use other apps
 
-**[Download ZiiJHayDupe.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.8/ZiiJHayDupe.apk)** · v0.8 · ~692 KB · Android 8.0+
+**[Download ZiiJHayDupe.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.9/ZiiJHayDupe.apk)** · v0.9 · ~696 KB · Android 8.0+
 
 ---
 
