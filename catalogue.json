@@ -3,16 +3,16 @@
     {
       "apkSizeBytes": 487331,
       "description": "Hatch by CJVFX opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. Hatch by CJVFX works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.6/Hatch.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhayhatch.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.6/Hatch.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/hatch.png",
       "id": "ziijhayhatch",
       "minAndroid": "8.0",
       "name": "Hatch by CJVFX",
       "package": "com.cjd.spaceextract",
       "screenshots": [
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hatch-1.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hatch-2.png"
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-1.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-2.png"
       ],
       "sha256": "e2744bdbf680583ec1e266dd136586d12c7fb17f8079d324c77e5efb1496fdc1",
       "tagline": "Open big ZIP files, even with almost no free space.",
@@ -27,7 +27,7 @@
       ],
       "versionCode": 6,
       "versionName": "0.6",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.5/Hatch by CJVFX_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch_Ad.mp4",
       "whatsNew": "New name, same app: ZiiJhayHatch is now Hatch by CJVFX. Everything works the same, and your files and settings stay. Update checks now look at the new CJVFX home first, with the old home as a fallback.",
       "why": [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
@@ -39,20 +39,20 @@
     {
       "apkSizeBytes": 475047,
       "description": "Pack by CJVFX takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, Pack by CJVFX puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.6/Pack.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhaypack.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.6/Pack.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/pack.png",
       "id": "ziijhaypack",
       "minAndroid": "8.0",
       "name": "Pack by CJVFX",
       "package": "com.cjd.ziijhaypack",
       "screenshots": [
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-1.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-2.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-3.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-4.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-5.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/pack-6.png"
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-1.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-2.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-3.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-4.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-5.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-6.png"
       ],
       "sha256": "716761f8e402c80922337db307e17bc5bfc4ea4f8b956da44ef1f321dbbcb0ca",
       "tagline": "Pack a game's files into one shareable file — no re-downloading.",
@@ -67,7 +67,7 @@
       ],
       "versionCode": 6,
       "versionName": "0.6",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.5/Pack by CJVFX_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack_Ad.mp4",
       "whatsNew": "New name, same app: ZiiJhayPack is now Pack by CJVFX. Your packs and settings stay exactly as they were. Update checks now look at the new CJVFX home first, with the old home as a fallback.",
       "why": [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
@@ -79,18 +79,18 @@
     {
       "apkSizeBytes": 500795,
       "description": "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.12/CJHub.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhayhub.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.12/CJHub.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub.png",
       "id": "ziijhayhub",
       "minAndroid": "8.0",
       "name": "CJ Hub",
       "package": "com.cjd.ziijhayhub",
       "screenshots": [
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-1.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-2.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-3.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-4.png"
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-1.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-2.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-3.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-4.png"
       ],
       "sha256": "f4b943eb509867b3a8e1d944f7f5ad12b0c1b4a31544e506493931d403c83667",
       "tagline": "All of CJVFX's apps in one place.",
@@ -102,7 +102,7 @@
       ],
       "versionCode": 12,
       "versionName": "0.12",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.9/CJ Hub_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub_Ad.mp4",
       "whatsNew": "New name, same app: ZiiJhay Hub is now CJ Hub, and the whole family has new CJVFX names. The app list now loads from the new CJVFX home first, with the old home as a fallback, so updates keep working through the move.",
       "why": [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
@@ -113,17 +113,17 @@
     {
       "apkSizeBytes": 470900,
       "description": "K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ktaskzj.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktaskzj.png",
       "id": "ktaskzj",
       "minAndroid": "8.0",
       "name": "K-Task ZJ",
       "package": "com.cjd.ktaskzj",
       "screenshots": [
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/ktaskzj-1.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/ktaskzj-2.png",
-        "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/ktaskzj-3.png"
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-1.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-2.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-3.png"
       ],
       "sha256": "071552dcb8ae2466b377f2cad808c26b67e0f41b4f9ff14f7637fa0f810114e7",
       "tagline": "Put background apps to sleep and keep your phone fast.",
@@ -137,7 +137,7 @@
       ],
       "versionCode": 7,
       "versionName": "0.7",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.6/KTaskZJ_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTask_Ad.mp4",
       "whatsNew": "K-Task ZJ keeps its name; the family around it is now CJVFX. Update checks now look at the new CJVFX home first, with the old home as a fallback.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
@@ -149,9 +149,9 @@
     {
       "apkSizeBytes": 26449675,
       "description": "In development — early build, free to try. Gx Galaxy is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. The few things a phone simply cannot do are stated plainly in the app instead of being faked. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/gxgalaxy.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gxgalaxy.png",
       "id": "gxgalaxy",
       "minAndroid": "8.0",
       "name": "Gx Galaxy",
@@ -168,7 +168,7 @@
       ],
       "versionCode": 13,
       "versionName": "0.13",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4",
       "whatsNew": "Gx Galaxy keeps its name; the family around it is now CJVFX. Update checks now look at the new CJVFX home first, with the old home as a fallback, and the About link points to the new CJVFX GitHub.",
       "why": [
         "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
@@ -180,9 +180,9 @@
     {
       "apkSizeBytes": 721195,
       "description": "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.10/Dupe.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhaydupe.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.10/Dupe.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe.png",
       "id": "ziijhaydupe",
       "minAndroid": "8.0",
       "name": "Dupe by CJVFX",
@@ -199,7 +199,7 @@
       ],
       "versionCode": 10,
       "versionName": "0.10",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.9/Dupe by CJVFX_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe_Ad.mp4",
       "whatsNew": "New name, same app: ZiiJHayDupe is now Dupe by CJVFX. New in this version: the app can check for its own updates (Settings, About, Check for updates), looking at the new CJVFX home first with the old home as a fallback.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
@@ -211,9 +211,9 @@
     {
       "apkSizeBytes": 519729,
       "description": "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.9/Wake.apk",
-      "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake.apk",
-      "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhaywake.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake.apk",
+      "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.9/Wake.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/wake.png",
       "id": "ziijhaywake",
       "minAndroid": "8.0",
       "name": "Wake by CJVFX",
@@ -230,7 +230,7 @@
       ],
       "versionCode": 9,
       "versionName": "0.9",
-      "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.7/Wake by CJVFX_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake_Ad.mp4",
       "whatsNew": "New name, same app: ZiiJHayWake is now Wake by CJVFX. Your places and trips stay. New in this version: the app can check for its own updates (Settings, About, Check for updates), looking at the new CJVFX home first with the old home as a fallback.",
       "why": [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
@@ -240,6 +240,6 @@
       ]
     }
   ],
-  "catalogueVersion": 14,
+  "catalogueVersion": 15,
   "updated": "2026-12-11"
 }

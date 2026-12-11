@@ -1,9 +1,9 @@
 # CJVFX Apps
 
 <p align="center">
-  <a href="https://github.com/ziijhayvfx/ziijhay-apps/releases"><img src="https://img.shields.io/github/downloads/ziijhayvfx/ziijhay-apps/total?style=for-the-badge&color=8B5CF6&label=DOWNLOADS" alt="Total downloads"></a>
-  <a href="https://github.com/ziijhayvfx/ziijhay-apps/releases/latest"><img src="https://img.shields.io/github/v/release/ziijhayvfx/ziijhay-apps?style=for-the-badge&color=22D3EE&label=LATEST%20RELEASE" alt="Latest release"></a>
-  <a href="https://github.com/ziijhayvfx/ziijhay-apps/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ziijhayvfx/ziijhay-apps?style=for-the-badge&color=0EA5E9" alt="License: MIT"></a>
+  <a href="https://github.com/ceejvfx/ceejvfx-apps/releases"><img src="https://img.shields.io/github/downloads/ceejvfx/ceejvfx-apps/total?style=for-the-badge&color=8B5CF6&label=DOWNLOADS" alt="Total downloads"></a>
+  <a href="https://github.com/ceejvfx/ceejvfx-apps/releases/latest"><img src="https://img.shields.io/github/v/release/ceejvfx/ceejvfx-apps?style=for-the-badge&color=22D3EE&label=LATEST%20RELEASE" alt="Latest release"></a>
+  <a href="https://github.com/ceejvfx/ceejvfx-apps/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ceejvfx/ceejvfx-apps?style=for-the-badge&color=0EA5E9" alt="License: MIT"></a>
 </p>
 
 Small, lightweight Android apps made by **Carl Justine Dagohoy (CJVFX)** — built for real problems on real phones, especially phones with small storage. Every app is free, small (most are under 700 KB; Gx Galaxy, still in development, is larger), works on **Android 8.0 and up**, and is explained in simple words inside the **CJ Hub** app.
@@ -12,17 +12,17 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 ---
 
-## <img src="images/ziijhayhub.png" alt="CJ Hub icon" width="48"> CJ Hub
+## <img src="images/cjhub.png" alt="CJ Hub icon" width="48"> CJ Hub
 
 **All of CJVFX's apps in one place.**
 
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.12/CJHub.apk)** · v0.12 · ~489 KB · Android 8.0+
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk)** · v0.12 · ~489 KB · Android 8.0+
 
 ---
 
-## <img src="images/ziijhayhatch.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
+## <img src="images/hatch.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
 
 <p align="center"><img src="images/hatch-banner.png" alt="Hatch by CJVFX banner" width="100%"></p>
 
@@ -36,11 +36,11 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download Hatch.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.6/Hatch.apk)** · v0.6 · ~476 KB · Android 8.0+
+**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk)** · v0.6 · ~476 KB · Android 8.0+
 
 ---
 
-## <img src="images/ziijhaypack.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
+## <img src="images/pack.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
 
 <p align="center"><img src="images/pack-banner.png" alt="Pack by CJVFX banner" width="100%"></p>
 
@@ -54,7 +54,7 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download Pack.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.6/Pack.apk)** · v0.6 · ~464 KB · Android 8.0+
+**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk)** · v0.6 · ~464 KB · Android 8.0+
 
 ---
 
@@ -72,7 +72,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTaskZJ.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk)** · v0.7 · ~460 KB · Android 8.0+
+**[Download KTaskZJ.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk)** · v0.7 · ~460 KB · Android 8.0+
 
 ---
 
@@ -90,11 +90,11 @@ Why you need it:
 - Honest on every phone: no root, Shizuku and root each unlock what they truly can, and anything the platform cannot do is labelled as such — never faked
 - Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone
 
-**[Download GxGalaxy.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk)** · v0.13 · ~25.2 MB · Android 8.0+ · In development — free to try
+**[Download GxGalaxy.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk)** · v0.13 · ~25.2 MB · Android 8.0+ · In development — free to try
 
 ---
 
-## <img src="images/ziijhaydupe.png" alt="Dupe by CJVFX icon" width="48"> Dupe by CJVFX
+## <img src="images/dupe.png" alt="Dupe by CJVFX icon" width="48"> Dupe by CJVFX
 
 <p align="center"><img src="images/dupe-banner.png" alt="Dupe by CJVFX banner" width="100%"></p>
 
@@ -109,11 +109,11 @@ Why you need it:
 - Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
 - Scans and removals keep running in the background with a progress notification while you use other apps
 
-**[Download Dupe.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.10/Dupe.apk)** · v0.10 · ~704 KB · Android 8.0+
+**[Download Dupe.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk)** · v0.10 · ~704 KB · Android 8.0+
 
 ---
 
-## <img src="images/ziijhaywake.png" alt="Wake by CJVFX icon" width="48"> Wake by CJVFX
+## <img src="images/wake.png" alt="Wake by CJVFX icon" width="48"> Wake by CJVFX
 
 <p align="center"><img src="images/wake-banner.png" alt="Wake by CJVFX banner" width="100%"></p>
 
@@ -127,7 +127,7 @@ Why you need it:
 - Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
 
-**[Download Wake.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.9/Wake.apk)** · v0.9 · ~507 KB · Android 8.0+
+**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake.apk)** · v0.9 · ~507 KB · Android 8.0+
 
 ---
 
@@ -145,4 +145,4 @@ Why you need it:
 
 ## Author
 
-**Carl Justine Dagohoy** — CJVFX · BS Computer Engineering student and developer, Philippines · [Portfolio](https://portfolio-cjd.netlify.app/) · [GitHub profile](https://github.com/ziijhayvfx)
+**Carl Justine Dagohoy** — CJVFX · BS Computer Engineering student and developer, Philippines · [Portfolio](https://portfolio-cjd.netlify.app/) · [GitHub profile](https://github.com/ceejvfx)
