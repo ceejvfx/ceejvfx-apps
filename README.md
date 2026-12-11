@@ -8,6 +8,8 @@
 
 Small, lightweight Android apps made by **Carl Justine Dagohoy (CJVFX)** — built for real problems on real phones, especially phones with small storage. Every app is free, small (most are under 700 KB; Gx Galaxy, still in development, is larger), works on **Android 8.0 and up**, and is explained in simple words inside the **CJ Hub** app.
 
+**Offline-first, with dark mode and haptic feedback:** the apps' core features work without an internet connection — only downloading apps and checking for updates need to be online.
+
 The easiest way to get everything: install **CJ Hub** first — it lists all the apps, explains each one, and keeps them updated. Or download any app directly from the links below.
 
 ---
@@ -18,7 +20,7 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub.apk)** · v0.14 · ~545 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4)
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.16/CJHub.apk)** · v0.16 · ~557 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4)
 
 ---
 
@@ -36,7 +38,7 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch.apk)** · v0.7 · ~508 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4)
+**[Download hatch-v0.9.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.9/hatch-v0.9.apk)** · v0.9 · ~528 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4)
 
 ---
 
@@ -54,7 +56,7 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack.apk)** · v0.7 · ~508 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4)
+**[Download pack-v0.9.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.9/pack-v0.9.apk)** · v0.9 · ~520 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4)
 
 ---
 
@@ -72,7 +74,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask.apk)** · v0.8 · ~476 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
+**[Download K-Task-by-CJVFX-v0.10.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.10/K-Task-by-CJVFX-v0.10.apk)** · v0.10 · ~492 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
 
 ---
 
@@ -90,7 +92,7 @@ Why you need it:
 - Honest on every phone: no root, Shizuku and root each unlock what they truly can, and anything the platform cannot do is labelled as such — never faked
 - Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone
 
-**[Download GxGalaxy.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk)** · v0.13 · ~25.2 MB · Android 8.0+ · In development — free to try · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4)
+**[Download GxGalaxy-v0.15.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.15/GxGalaxy-v0.15.apk)** · v0.15 · ~25.2 MB · Android 8.0+ · In development — free to try · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4)
 
 ---
 
@@ -109,7 +111,7 @@ Why you need it:
 - Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
 - Scans and removals keep running in the background with a progress notification while you use other apps
 
-**[Download Dupe.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe.apk)** · v0.11 · ~492 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4)
+**[Download Dupe-by-CJVFX-v0.13.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.13/Dupe-by-CJVFX-v0.13.apk)** · v0.13 · ~508 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4)
 
 ---
 
@@ -127,7 +129,7 @@ Why you need it:
 - Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
 
-**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.19/Wake.apk)** · v0.19 · ~524 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4)
+**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.19/Wake.apk)** · v0.19 · ~528 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4)
 
 ---
 
