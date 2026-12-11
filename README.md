@@ -6,7 +6,7 @@
   <a href="https://github.com/ziijhayvfx/ziijhay-apps/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ziijhayvfx/ziijhay-apps?style=for-the-badge&color=0EA5E9" alt="License: MIT"></a>
 </p>
 
-Small, lightweight Android apps made by **Carl Justine Dagohoy (ZiiJhayy)** — built for real problems on real phones, especially phones with small storage. Every app is free, tiny (about 100–250 KB), works on **Android 8.0 and up**, and is explained in simple words inside the **ZiiJhay Hub** app.
+Small, lightweight Android apps made by **Carl Justine Dagohoy (ZiiJhayy)** — built for real problems on real phones, especially phones with small storage. Every app is free, small (most are under 700 KB; Gx Galaxy, still in development, is larger), works on **Android 8.0 and up**, and is explained in simple words inside the **ZiiJhay Hub** app.
 
 The easiest way to get everything: install **ZiiJhay Hub** first — it lists all the apps, explains each one, and keeps them updated. Or download any app directly from the links below.
 
@@ -18,7 +18,7 @@ The easiest way to get everything: install **ZiiJhay Hub** first — it lists al
 
 ZiiJhay Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download ZiiJhayHub.apk](https://github.com/ZiiJhay/ziijhay-apps/releases/download/hub-v0.1/ZiiJhayHub.apk)** · v0.1 · ~103 KB · Android 8.0+
+**[Download ZiiJhayHub.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.9/ZiiJhayHub.apk)** · v0.9 · ~453 KB · Android 8.0+
 
 ---
 
@@ -34,7 +34,7 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download ZiiJhayHatch.apk](https://github.com/ZiiJhay/ziijhay-apps/releases/download/hatch-v0.1/ZiiJhayHatch.apk)** · v0.1 · ~235 KB · Android 8.0+
+**[Download ZiiJhayHatch.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.5/ZiiJhayHatch.apk)** · v0.5 · ~476 KB · Android 8.0+
 
 ---
 
@@ -50,7 +50,39 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download ZiiJhayPack.apk](https://github.com/ZiiJhay/ziijhay-apps/releases/download/pack-v0.1/ZiiJhayPack.apk)** · v0.1 · ~243 KB · Android 8.0+
+**[Download ZiiJhayPack.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.5/ZiiJhayPack.apk)** · v0.5 · ~464 KB · Android 8.0+
+
+---
+
+## <img src="images/ktaskzj.png" alt="K-Task ZJ icon" width="48"> K-Task ZJ
+
+**Put background apps to sleep and keep your phone fast.**
+
+K-Task ZJ puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping.
+
+Why you need it:
+- Apps that keep running in the background drain your battery and eat your memory; sleeping them stops all of that until you open them again
+- No root needed: on a normal phone, K-Task ZJ opens each app's settings page and taps Force stop for you, one app at a time. Root and Shizuku work too, and are faster
+- Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
+- A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
+
+**[Download KTaskZJ.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.6/KTaskZJ.apk)** · v0.6 · ~460 KB · Android 8.0+
+
+---
+
+## <img src="images/gxgalaxy.png" alt="Gx Galaxy icon" width="48"> Gx Galaxy
+
+**Your own game space: boost, an in-game bar, and a console lobby. In development — early build, free to try.**
+
+Gx Galaxy (by ZGDNEXT) is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. Because it is still in development, some parts are rough, and some features need Shizuku or root.
+
+Why you need it:
+- A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared
+- Tools while you play: an in-game bar and panels with a crosshair, FPS results with 1% and 5% lows, a Hunt Mode lens, recording and screenshots, and a mini companion who greets you by name
+- Honest on every phone: no root, Shizuku and root each unlock what they truly can, and anything the platform cannot do is labelled as such — never faked
+- Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone
+
+**[Download GxGalaxy.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy.apk)** · v0.12 · ~25.2 MB · Android 8.0+ · In development — free to try
 
 ---
 
@@ -85,4 +117,4 @@ Why you need it:
 
 ## Author
 
-**Carl Justine Dagohoy** — ZiiJhayy · BS Computer Engineering student and developer, Philippines · [Portfolio](https://portfolio-cjd.netlify.app/) · [GitHub profile](https://github.com/ZiiJhay)
+**Carl Justine Dagohoy** — ZiiJhayy · BS Computer Engineering student and developer, Philippines · [Portfolio](https://portfolio-cjd.netlify.app/) · [GitHub profile](https://github.com/ziijhayvfx)
