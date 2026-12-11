@@ -139,9 +139,15 @@ Why you need it:
 
 **Updates:** the apps quietly check this repository for newer versions (only when you are online). When one is ready, you will see an **Update found** card with the What's new notes and a choice to download or skip. You can also let **CJ Hub** handle all updates for you.
 
+## Privacy
+
+No accounts, no ads, no analytics. The full, per-app privacy policy — written from the apps' actual code and permissions — is in **[PRIVACY.md](PRIVACY.md)** and on the [portfolio site](https://portfolio-cjd.netlify.app/privacy.html).
+
 ## For developers
 
 `catalogue.json` in this repository is the machine-readable app list the CJ Hub reads (names, descriptions, tutorials, versions, and download links). The source code of each app lives in its own public repository under [github.com/ceejvfx](https://github.com/ceejvfx) — [cjhub](https://github.com/ceejvfx/cjhub), [wake](https://github.com/ceejvfx/wake), [dupe](https://github.com/ceejvfx/dupe), [hatch](https://github.com/ceejvfx/hatch), [pack](https://github.com/ceejvfx/pack), [ktask](https://github.com/ceejvfx/ktask), and [gxgalaxy](https://github.com/ceejvfx/gxgalaxy).
+
+Play Store readiness (checklist only, nothing submitted): [PLAYSTORE_READINESS.md](PLAYSTORE_READINESS.md).
 
 ## Author
 
