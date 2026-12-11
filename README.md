@@ -141,7 +141,7 @@ Why you need it:
 
 ## For developers
 
-`catalogue.json` in this repository is the machine-readable app list the CJ Hub reads (names, descriptions, tutorials, versions, and download links). The source code of the apps lives in Carl's private repositories.
+`catalogue.json` in this repository is the machine-readable app list the CJ Hub reads (names, descriptions, tutorials, versions, and download links). The source code of each app lives in its own public repository under [github.com/ceejvfx](https://github.com/ceejvfx) — [cjhub](https://github.com/ceejvfx/cjhub), [wake](https://github.com/ceejvfx/wake), [dupe](https://github.com/ceejvfx/dupe), [hatch](https://github.com/ceejvfx/hatch), [pack](https://github.com/ceejvfx/pack), [ktaskzj](https://github.com/ceejvfx/ktaskzj), and [gxgalaxy](https://github.com/ceejvfx/gxgalaxy).
 
 ## Author
 
