@@ -18,7 +18,7 @@ The easiest way to get everything: install **ZiiJhay Hub** first — it lists al
 
 ZiiJhay Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download ZiiJhayHub.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.10/ZiiJhayHub.apk)** · v0.10 · ~465 KB · Android 8.0+
+**[Download ZiiJhayHub.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.11/ZiiJhayHub.apk)** · v0.11 · ~489 KB · Android 8.0+
 
 ---
 
