@@ -127,7 +127,7 @@ Why you need it:
 - Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
 
-**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.11/Wake.apk)** · v0.11 · ~507 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.11/Wake_Ad.mp4)
+**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake.apk)** · v0.12 · ~512 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.11/Wake_Ad.mp4)
 
 ---
 
