@@ -127,7 +127,7 @@ Why you need it:
 - Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
 
-**[Download ZiiJHayWake.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.7/ZiiJHayWake.apk)** · v0.7 · ~492 KB · Android 8.0+
+**[Download ZiiJHayWake.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.8/ZiiJHayWake.apk)** · v0.8 · ~492 KB · Android 8.0+
 
 ---
 
