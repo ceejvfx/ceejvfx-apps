@@ -24,6 +24,8 @@ ZiiJhay Hub is the front door: it lists every app, says what each one is for and
 
 ## <img src="images/ziijhayhatch.png" alt="ZiiJhayHatch icon" width="48"> ZiiJhayHatch
 
+<p align="center"><img src="images/hatch-banner.png" alt="ZiiJhayHatch banner" width="100%"></p>
+
 **Open big ZIP files, even with almost no free space.**
 
 A normal extractor needs room for the ZIP *and* everything inside it at the same time. ZiiJhayHatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller — so a 60 GB game ZIP no longer needs 120 GB free, only room for the largest single file inside.
@@ -40,6 +42,8 @@ Why you need it:
 
 ## <img src="images/ziijhaypack.png" alt="ZiiJhayPack icon" width="48"> ZiiJhayPack
 
+<p align="center"><img src="images/pack-banner.png" alt="ZiiJhayPack banner" width="100%"></p>
+
 **Pack a game's files into one shareable file — no re-downloading.**
 
 ZiiJhayPack takes a game's big folders (Android/data and Android/obb) and squeezes them into one pack file you can share with a friend or keep as a backup. On the other phone, it puts the files back in the right folders and checks every single one — so nobody has to download the whole game again.
@@ -55,6 +59,8 @@ Why you need it:
 ---
 
 ## <img src="images/ktaskzj.png" alt="K-Task ZJ icon" width="48"> K-Task ZJ
+
+<p align="center"><img src="images/ktask-banner.png" alt="K-Task ZJ banner" width="100%"></p>
 
 **Put background apps to sleep and keep your phone fast.**
 
