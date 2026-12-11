@@ -1,5 +1,11 @@
 # ZiiJhay Apps
 
+<p align="center">
+  <a href="https://github.com/ziijhayvfx/ziijhay-apps/releases"><img src="https://img.shields.io/github/downloads/ziijhayvfx/ziijhay-apps/total?style=for-the-badge&color=8B5CF6&label=DOWNLOADS" alt="Total downloads"></a>
+  <a href="https://github.com/ziijhayvfx/ziijhay-apps/releases/latest"><img src="https://img.shields.io/github/v/release/ziijhayvfx/ziijhay-apps?style=for-the-badge&color=22D3EE&label=LATEST%20RELEASE" alt="Latest release"></a>
+  <a href="https://github.com/ziijhayvfx/ziijhay-apps/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ziijhayvfx/ziijhay-apps?style=for-the-badge&color=0EA5E9" alt="License: MIT"></a>
+</p>
+
 Small, lightweight Android apps made by **Carl Justine Dagohoy (ZiiJhayy)** — built for real problems on real phones, especially phones with small storage. Every app is free, tiny (about 100–250 KB), works on **Android 8.0 and up**, and is explained in simple words inside the **ZiiJhay Hub** app.
 
 The easiest way to get everything: install **ZiiJhay Hub** first — it lists all the apps, explains each one, and keeps them updated. Or download any app directly from the links below.
