@@ -75,9 +75,9 @@
       ]
     },
     {
-      "apkSizeBytes": 463765,
+      "apkSizeBytes": 476136,
       "description": "ZiiJhay Hub is the front door for all of ZiiJhay's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.9/ZiiJhayHub.apk",
+      "downloadUrl": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.10/ZiiJhayHub.apk",
       "icon": "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/icons/ziijhayhub.png",
       "id": "ziijhayhub",
       "minAndroid": "8.0",
@@ -89,7 +89,7 @@
         "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-3.png",
         "https://raw.githubusercontent.com/ziijhayvfx/ziijhay-apps/main/images/screenshots/hub-4.png"
       ],
-      "sha256": "8575cdbfbdb27da1a9638e08515773a58c87ab0e6bf8df7372523844dad42bf2",
+      "sha256": "98734fc63823080ed205711b550fbbc98c578039275bdb2c9c650e1ff0d9e194",
       "tagline": "All of ZiiJhay's apps in one place.",
       "tutorial": [
         "Open ZiiJhay Hub and browse the app list.",
@@ -97,10 +97,10 @@
         "Tap Install to download the app, or Open if you already have it.",
         "When an update is ready, the app shows an Update found card — tap Download and install, or Skip for now."
       ],
-      "versionCode": 9,
-      "versionName": "0.9",
+      "versionCode": 10,
+      "versionName": "0.10",
       "video": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.9/ZiiJhayHub_Ad.mp4",
-      "whatsNew": "A prettier Hub with a new host! The family’s mini mascot greets you from a gradient header, app pages slide in smoothly, the ad-video player is fixed (pause and seek answer instantly, even while scrolling, and your place is remembered), and icons for all five apps are built in.",
+      "whatsNew": "ZiiJHayDupe joins the family with her real icon built in — all six apps now show their own artwork. The bundled offline app list is refreshed to the current six apps and versions too.",
       "why": [
         "One small app to install, and every ZiiJhay app is inside: what it does, why you need it, and how to use it.",
         "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
@@ -202,6 +202,6 @@
       ]
     }
   ],
-  "catalogueVersion": 7,
+  "catalogueVersion": 8,
   "updated": "2026-12-11"
 }
