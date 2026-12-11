@@ -78,6 +78,8 @@ Why you need it:
 
 ## <img src="images/gxgalaxy.png" alt="Gx Galaxy icon" width="48"> Gx Galaxy
 
+<p align="center"><img src="images/gx-banner.png" alt="Gx Galaxy banner" width="100%"></p>
+
 **Your own game space: boost, an in-game bar, and a console lobby. In development — early build, free to try.**
 
 Gx Galaxy (by ZGDNEXT) is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. Because it is still in development, some parts are rough, and some features need Shizuku or root.
@@ -93,6 +95,8 @@ Why you need it:
 ---
 
 ## <img src="images/ziijhaydupe.png" alt="ZiiJHayDupe icon" width="48"> ZiiJHayDupe
+
+<p align="center"><img src="images/dupe-banner.png" alt="ZiiJHayDupe banner" width="100%"></p>
 
 **Find exact copies of the same file and remove the extras safely.**
 
