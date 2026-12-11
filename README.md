@@ -18,7 +18,7 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk)** · v0.12 · ~489 KB · Android 8.0+
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.13/CJHub.apk)** · v0.13 · ~525 KB · Android 8.0+
 
 ---
 
@@ -36,7 +36,7 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk)** · v0.6 · ~476 KB · Android 8.0+
+**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch.apk)** · v0.7 · ~508 KB · Android 8.0+
 
 ---
 
@@ -54,7 +54,7 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk)** · v0.6 · ~464 KB · Android 8.0+
+**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack.apk)** · v0.7 · ~508 KB · Android 8.0+
 
 ---
 
@@ -72,7 +72,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTaskZJ.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk)** · v0.7 · ~460 KB · Android 8.0+
+**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask.apk)** · v0.8 · ~476 KB · Android 8.0+
 
 ---
 
@@ -109,7 +109,7 @@ Why you need it:
 - Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
 - Scans and removals keep running in the background with a progress notification while you use other apps
 
-**[Download Dupe.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk)** · v0.10 · ~704 KB · Android 8.0+
+**[Download Dupe.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe.apk)** · v0.11 · ~492 KB · Android 8.0+
 
 ---
 
@@ -141,7 +141,7 @@ Why you need it:
 
 ## For developers
 
-`catalogue.json` in this repository is the machine-readable app list the CJ Hub reads (names, descriptions, tutorials, versions, and download links). The source code of each app lives in its own public repository under [github.com/ceejvfx](https://github.com/ceejvfx) — [cjhub](https://github.com/ceejvfx/cjhub), [wake](https://github.com/ceejvfx/wake), [dupe](https://github.com/ceejvfx/dupe), [hatch](https://github.com/ceejvfx/hatch), [pack](https://github.com/ceejvfx/pack), [ktaskzj](https://github.com/ceejvfx/ktaskzj), and [gxgalaxy](https://github.com/ceejvfx/gxgalaxy).
+`catalogue.json` in this repository is the machine-readable app list the CJ Hub reads (names, descriptions, tutorials, versions, and download links). The source code of each app lives in its own public repository under [github.com/ceejvfx](https://github.com/ceejvfx) — [cjhub](https://github.com/ceejvfx/cjhub), [wake](https://github.com/ceejvfx/wake), [dupe](https://github.com/ceejvfx/dupe), [hatch](https://github.com/ceejvfx/hatch), [pack](https://github.com/ceejvfx/pack), [ktaskzj](https://github.com/ceejvfx/ktask), and [gxgalaxy](https://github.com/ceejvfx/gxgalaxy).
 
 ## Author
 
