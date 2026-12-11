@@ -113,6 +113,24 @@ Why you need it:
 
 ---
 
+## <img src="images/ziijhaywake.png" alt="ZiiJHayWake icon" width="48"> ZiiJHayWake
+
+<p align="center"><img src="images/wake-banner.png" alt="ZiiJHayWake banner" width="100%"></p>
+
+**Wake up at your stop — sleep on the ride, never past it. NEW**
+
+Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. ZiiJHayWake watches GPS quietly in the background and fires a full-screen wake alert over your lock screen when you are close. Perfect for jeepney, bus, and train rides.
+
+Why you need it:
+- Never sleep past your stop: pick your wake radius per place, and choose vibration, sound, or both — even your own custom wake sound
+- See the whole ride: the trip map and full-screen tappable map show C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance (a driving-profile guide, so jeep/bus may take a slightly different road)
+- Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
+- Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
+
+**[Download ZiiJHayWake.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.7/ZiiJHayWake.apk)** · v0.7 · ~492 KB · Android 8.0+
+
+---
+
 ## How installing works
 
 1. Tap a **Download** link above and save the `.apk` file.
