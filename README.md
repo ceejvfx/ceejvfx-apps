@@ -1,4 +1,4 @@
-# ZiiJhay Apps
+# CJVFX Apps
 
 <p align="center">
   <a href="https://github.com/ziijhayvfx/ziijhay-apps/releases"><img src="https://img.shields.io/github/downloads/ziijhayvfx/ziijhay-apps/total?style=for-the-badge&color=8B5CF6&label=DOWNLOADS" alt="Total downloads"></a>
@@ -6,29 +6,29 @@
   <a href="https://github.com/ziijhayvfx/ziijhay-apps/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ziijhayvfx/ziijhay-apps?style=for-the-badge&color=0EA5E9" alt="License: MIT"></a>
 </p>
 
-Small, lightweight Android apps made by **Carl Justine Dagohoy (ZiiJhayy)** — built for real problems on real phones, especially phones with small storage. Every app is free, small (most are under 700 KB; Gx Galaxy, still in development, is larger), works on **Android 8.0 and up**, and is explained in simple words inside the **ZiiJhay Hub** app.
+Small, lightweight Android apps made by **Carl Justine Dagohoy (CJVFX)** — built for real problems on real phones, especially phones with small storage. Every app is free, small (most are under 700 KB; Gx Galaxy, still in development, is larger), works on **Android 8.0 and up**, and is explained in simple words inside the **CJ Hub** app.
 
-The easiest way to get everything: install **ZiiJhay Hub** first — it lists all the apps, explains each one, and keeps them updated. Or download any app directly from the links below.
-
----
-
-## <img src="images/ziijhayhub.png" alt="ZiiJhay Hub icon" width="48"> ZiiJhay Hub
-
-**All of ZiiJhay's apps in one place.**
-
-ZiiJhay Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
-
-**[Download ZiiJhayHub.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.11/ZiiJhayHub.apk)** · v0.11 · ~489 KB · Android 8.0+
+The easiest way to get everything: install **CJ Hub** first — it lists all the apps, explains each one, and keeps them updated. Or download any app directly from the links below.
 
 ---
 
-## <img src="images/ziijhayhatch.png" alt="ZiiJhayHatch icon" width="48"> ZiiJhayHatch
+## <img src="images/ziijhayhub.png" alt="CJ Hub icon" width="48"> CJ Hub
 
-<p align="center"><img src="images/hatch-banner.png" alt="ZiiJhayHatch banner" width="100%"></p>
+**All of CJVFX's apps in one place.**
+
+CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
+
+**[Download CJHub.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hub-v0.12/CJHub.apk)** · v0.12 · ~489 KB · Android 8.0+
+
+---
+
+## <img src="images/ziijhayhatch.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
+
+<p align="center"><img src="images/hatch-banner.png" alt="Hatch by CJVFX banner" width="100%"></p>
 
 **Open big ZIP files, even with almost no free space.**
 
-A normal extractor needs room for the ZIP *and* everything inside it at the same time. ZiiJhayHatch works the other way: as each file comes out and is checked, the ZIP itself gets smaller — so a 60 GB game ZIP no longer needs 120 GB free, only room for the largest single file inside.
+A normal extractor needs room for the ZIP *and* everything inside it at the same time. Hatch by CJVFX works the other way: as each file comes out and is checked, the ZIP itself gets smaller — so a 60 GB game ZIP no longer needs 120 GB free, only room for the largest single file inside.
 
 Why you need it:
 - Made for phones with small storage: the app itself is tiny and keeps working in the background with a progress notification
@@ -36,17 +36,17 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download ZiiJhayHatch.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.5/ZiiJhayHatch.apk)** · v0.5 · ~476 KB · Android 8.0+
+**[Download Hatch.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/hatch-v0.6/Hatch.apk)** · v0.6 · ~476 KB · Android 8.0+
 
 ---
 
-## <img src="images/ziijhaypack.png" alt="ZiiJhayPack icon" width="48"> ZiiJhayPack
+## <img src="images/ziijhaypack.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
 
-<p align="center"><img src="images/pack-banner.png" alt="ZiiJhayPack banner" width="100%"></p>
+<p align="center"><img src="images/pack-banner.png" alt="Pack by CJVFX banner" width="100%"></p>
 
 **Pack a game's files into one shareable file — no re-downloading.**
 
-ZiiJhayPack takes a game's big folders (Android/data and Android/obb) and squeezes them into one pack file you can share with a friend or keep as a backup. On the other phone, it puts the files back in the right folders and checks every single one — so nobody has to download the whole game again.
+Pack by CJVFX takes a game's big folders (Android/data and Android/obb) and squeezes them into one pack file you can share with a friend or keep as a backup. On the other phone, it puts the files back in the right folders and checks every single one — so nobody has to download the whole game again.
 
 Why you need it:
 - Game data can be many gigabytes; downloading it again is slow and eats mobile data
@@ -54,7 +54,7 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download ZiiJhayPack.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.5/ZiiJhayPack.apk)** · v0.5 · ~464 KB · Android 8.0+
+**[Download Pack.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/pack-v0.6/Pack.apk)** · v0.6 · ~464 KB · Android 8.0+
 
 ---
 
@@ -72,7 +72,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTaskZJ.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.6/KTaskZJ.apk)** · v0.6 · ~460 KB · Android 8.0+
+**[Download KTaskZJ.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk)** · v0.7 · ~460 KB · Android 8.0+
 
 ---
 
@@ -90,36 +90,36 @@ Why you need it:
 - Honest on every phone: no root, Shizuku and root each unlock what they truly can, and anything the platform cannot do is labelled as such — never faked
 - Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone
 
-**[Download GxGalaxy.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.12/GxGalaxy.apk)** · v0.12 · ~25.2 MB · Android 8.0+ · In development — free to try
+**[Download GxGalaxy.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk)** · v0.13 · ~25.2 MB · Android 8.0+ · In development — free to try
 
 ---
 
-## <img src="images/ziijhaydupe.png" alt="ZiiJHayDupe icon" width="48"> ZiiJHayDupe
+## <img src="images/ziijhaydupe.png" alt="Dupe by CJVFX icon" width="48"> Dupe by CJVFX
 
-<p align="center"><img src="images/dupe-banner.png" alt="ZiiJHayDupe banner" width="100%"></p>
+<p align="center"><img src="images/dupe-banner.png" alt="Dupe by CJVFX banner" width="100%"></p>
 
 **Find exact copies of the same file and remove the extras safely.**
 
-ZiiJHayDupe finds copies of the same file on your phone — even when one is called "1. Example.mp3" and the other "Example.mp3" — and removes the extra copies. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone.
+Dupe by CJVFX finds copies of the same file on your phone — even when one is called "1. Example.mp3" and the other "Example.mp3" — and removes the extra copies. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone.
 
 Why you need it:
-- Copies pile up quietly — the same song downloaded twice, photos saved again and again. ZiiJHayDupe finds them by their contents, not their names
+- Copies pile up quietly — the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names
 - Safe by design: one copy in every group always stays, you review before anything is removed, and in Normal mode on Android 11 and up removed files go to the system trash first
 - Works three ways — Normal (no root), Shizuku, or Root. In Shizuku and Root modes removal is permanent (no trash), and the app says so plainly
 - Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
 - Scans and removals keep running in the background with a progress notification while you use other apps
 
-**[Download ZiiJHayDupe.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.9/ZiiJHayDupe.apk)** · v0.9 · ~696 KB · Android 8.0+
+**[Download Dupe.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/dupe-v0.10/Dupe.apk)** · v0.10 · ~704 KB · Android 8.0+
 
 ---
 
-## <img src="images/ziijhaywake.png" alt="ZiiJHayWake icon" width="48"> ZiiJHayWake
+## <img src="images/ziijhaywake.png" alt="Wake by CJVFX icon" width="48"> Wake by CJVFX
 
-<p align="center"><img src="images/wake-banner.png" alt="ZiiJHayWake banner" width="100%"></p>
+<p align="center"><img src="images/wake-banner.png" alt="Wake by CJVFX banner" width="100%"></p>
 
 **Wake up at your stop — sleep on the ride, never past it. NEW**
 
-Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. ZiiJHayWake watches GPS quietly in the background and fires a full-screen wake alert over your lock screen when you are close. Perfect for jeepney, bus, and train rides.
+Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. Wake by CJVFX watches GPS quietly in the background and fires a full-screen wake alert over your lock screen when you are close. Perfect for jeepney, bus, and train rides.
 
 Why you need it:
 - Never sleep past your stop: pick your wake radius per place, and choose vibration, sound, or both — even your own custom wake sound
@@ -127,7 +127,7 @@ Why you need it:
 - Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
 
-**[Download ZiiJHayWake.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.8/ZiiJHayWake.apk)** · v0.8 · ~492 KB · Android 8.0+
+**[Download Wake.apk](https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.9/Wake.apk)** · v0.9 · ~507 KB · Android 8.0+
 
 ---
 
@@ -137,12 +137,12 @@ Why you need it:
 2. Open the file and allow installing from your browser/files app if Android asks.
 3. That's it — the apps are small and need no account.
 
-**Updates:** the apps quietly check this repository for newer versions (only when you are online). When one is ready, you will see an **Update found** card with the What's new notes and a choice to download or skip. You can also let **ZiiJhay Hub** handle all updates for you.
+**Updates:** the apps quietly check this repository for newer versions (only when you are online). When one is ready, you will see an **Update found** card with the What's new notes and a choice to download or skip. You can also let **CJ Hub** handle all updates for you.
 
 ## For developers
 
-`catalogue.json` in this repository is the machine-readable app list the ZiiJhay Hub reads (names, descriptions, tutorials, versions, and download links). The source code of the apps lives in Carl's private repositories.
+`catalogue.json` in this repository is the machine-readable app list the CJ Hub reads (names, descriptions, tutorials, versions, and download links). The source code of the apps lives in Carl's private repositories.
 
 ## Author
 
-**Carl Justine Dagohoy** — ZiiJhayy · BS Computer Engineering student and developer, Philippines · [Portfolio](https://portfolio-cjd.netlify.app/) · [GitHub profile](https://github.com/ziijhayvfx)
+**Carl Justine Dagohoy** — CJVFX · BS Computer Engineering student and developer, Philippines · [Portfolio](https://portfolio-cjd.netlify.app/) · [GitHub profile](https://github.com/ziijhayvfx)
