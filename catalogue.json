@@ -110,7 +110,7 @@
     {
       "apkSizeBytes": 507764,
       "description": "K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.11/K-Task-by-CJVFX-v0.11.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.12/KTask-v0.12.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktask-v2.png",
       "id": "ktaskzj",
       "minAndroid": "8.0",
@@ -121,7 +121,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-2.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-3.png"
       ],
-      "sha256": "74ccdc9a8e86e742adab053b7f749fbf21be02ba04a12401dea05db6aa957532",
+      "sha256": "9e6e695c40451425877086111336eb05f8e99dca9dbd1331beb61ede0cadd13c",
       "tagline": "Put background apps to sleep and keep your phone fast.",
       "tutorial": [
         "Open K-Task and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
@@ -131,10 +131,10 @@
         "To wake an app, just open it like normal. A slept app stays asleep until you do.",
         "Long-press an app to mark it Safe so it is never slept, or to Kill it — Kill also removes it from Recents on Root and Shizuku."
       ],
-      "versionCode": 11,
-      "versionName": "0.11",
+      "versionCode": 12,
+      "versionName": "0.12",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4",
-      "whatsNew": "Watch apps fall asleep one by one: the app being stopped pulses, then greys out with an Asleep check the moment it really stops, and the Hibernate bar counts honest progress — Sleeping 3 of 9 — in Root, Shizuku and No root mode. Works offline.",
+      "whatsNew": "Easier to use: a simple 3-step guide, one clear next-step button, No root first for most phones, helpful empty screens, and a calmer sleep animation. Works offline.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
         "No root needed: on a normal phone, K-Task opens each app's settings page and taps Force stop for you, one app at a time — the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
@@ -143,16 +143,16 @@
       ]
     },
     {
-      "apkSizeBytes": 26457867,
+      "apkSizeBytes": 26461963,
       "description": "In development — early build, free to try. Gx Galaxy is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. The few things a phone simply cannot do are stated plainly in the app instead of being faked. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.15/GxGalaxy-v0.15.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gx-v0.16/GxGalaxy-v0.16.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gxgalaxy.png",
       "id": "gxgalaxy",
       "minAndroid": "8.0",
       "name": "Gx Galaxy",
       "package": "com.cjd.gxgalaxy",
       "screenshots": [],
-      "sha256": "fa396284f1935c1f17f63297ff4b9ee50ed92c684edb0f88626f07329ab2d76c",
+      "sha256": "21c7b416cf62bd9729a437d9ce4b8d75f3afba1150ebfb6af82aa7ad92281eb1",
       "tagline": "Your own game space: boost, an in-game bar, and a console lobby. In development — early build, free to try.",
       "tutorial": [
         "Open Gx Galaxy and finish the short setup: your player name, the way in (no root, Shizuku, or root), and the permissions — each one says what it is for.",
@@ -161,10 +161,10 @@
         "In the game, open the bar from the floating icon or your edge swipe: the crosshair, chips, tools and panels are all there.",
         "After playing, check the Results and Career pages for your FPS, playtime and achievements."
       ],
-      "versionCode": 15,
-      "versionName": "0.15",
+      "versionCode": 16,
+      "versionName": "0.16",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4",
-      "whatsNew": "Dark mode, haptic feedback and offline-first game library — boost and launch your games and use the in-game toolbox without a connection. Still in development, free to try.",
+      "whatsNew": "Easier to use: grouped Settings, a simple How Gx Galaxy works guide, Add a game up front, and helpful empty screens with a clear next step. Still in development, works offline.",
       "why": [
         "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
         "Tools while you play: an in-game bar and panels with a crosshair, FPS results with 1% and 5% lows, a Hunt Mode lens, recording and screenshots, and a mini companion who greets you by name.",
@@ -234,6 +234,6 @@
       ]
     }
   ],
-  "catalogueVersion": 32,
+  "catalogueVersion": 33,
   "updated": "2026-12-12"
 }
