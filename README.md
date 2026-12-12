@@ -126,6 +126,7 @@ Why you need it:
 - See the whole ride: the trip map and full-screen tappable map show C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance (a driving-profile guide, so jeep/bus may take a slightly different road)
 - Works offline where it matters: the wake alarm needs no internet once a place is saved, offline maps can be downloaded per place, and offline trips reuse the cached route for that stop — labelled cached, never faked
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, shareable one-time trip snapshots, and trip stats/history
+- Jeep/bus trip mode with speed-based ETA, saved routes for your regular rides, and tap-only weather for your stop — offline-first, with cached routes labelled cached, never faked
 
 **[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.21/Wake.apk)** · v0.21 · ~544 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4)
 
