@@ -3,7 +3,7 @@
     {
       "apkSizeBytes": 540657,
       "description": "Hatch by CJVFX opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. Hatch by CJVFX works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.9/hatch-v0.9.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.10/Hatch-by-CJVFX-v0.10.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/hatch-v2.png",
       "id": "ziijhayhatch",
       "minAndroid": "8.0",
@@ -13,21 +13,21 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-1.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-2.png"
       ],
-      "sha256": "068bf3d91bda74d3f73216f30aafb7e9c51fd3d51d7e056dc0de0552aac3cc3f",
+      "sha256": "61da0695f41637c9a481ae248313379995b491eea6c5b5cd022df936c2ae6f01",
       "tagline": "Open big ZIP files, even with almost no free space.",
       "tutorial": [
         "Open Hatch by CJVFX. If you want to browse your folders inside the app, tap Allow on the file-access screen — or skip it and use the normal file picker.",
-        "Tap Choose a ZIP File and pick the ZIP you want to open.",
+        "Tap Choose a ZIP to open and pick the ZIP you want to open.",
         "Look at the list of what is inside, and at the line that says how much free space you need. It is only as big as the largest file inside.",
         "Choose where the files should go, then tap Start.",
         "You can leave the app while it works. The progress stays in the notification and in the small bar at the bottom of the app.",
         "When it is done, tap Open Folder on the Done screen to see your files.",
         "One thing to know: while it opens, the ZIP itself slowly shrinks and is used up — that is how it saves space. If you want to keep the ZIP, turn on Keep my ZIP before you start."
       ],
-      "versionCode": 9,
-      "versionName": "0.9",
+      "versionCode": 10,
+      "versionName": "0.10",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4",
-      "whatsNew": "Dark mode, haptic feedback and fully offline-first extraction — no connection needed to open big ZIPs on almost-full phones, with every file still checked as it comes out.",
+      "whatsNew": "Easier to use: a short \"How Hatch works\" guide on first run, plain 3 steps on Home, Help in Settings, and empty screens that offer \"Choose a ZIP to open\" right there. Works offline.",
       "why": [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
         "Made for phones with small storage: the app itself is tiny, and it keeps working in the background with a progress notification.",
@@ -36,9 +36,9 @@
       ]
     },
     {
-      "apkSizeBytes": 532391,
+      "apkSizeBytes": 536487,
       "description": "Pack by CJVFX takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, Pack by CJVFX puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.9/pack-v0.9.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.10/pack-v0.10.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/pack-v2.png",
       "id": "ziijhaypack",
       "minAndroid": "8.0",
@@ -52,21 +52,21 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-5.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-6.png"
       ],
-      "sha256": "b3e4f8803689c6618d8cb191e6ef078af07716cc4a62331287f8087164029c38",
+      "sha256": "35976dcaed459744f1df9ed4f215068f74f687307ba686b83076103a026b0d61",
       "tagline": "Pack a game's files into one shareable file — no re-downloading.",
       "tutorial": [
         "Open Pack by CJVFX and tap Pack.",
-        "Choose how the app may reach the game folders: Root if your phone is rooted, Shizuku if you use the Shizuku app, or Folder grant. A short guide inside the app walks you through the one you pick.",
+        "Choose how the app may reach the game folders: Root if your phone is rooted, Shizuku if you use the Shizuku app, or Folder you allow. A short guide inside the app walks you through the one you pick.",
         "Pick the game from the list. Only apps that really have data or obb files are shown.",
         "Choose what to pack: the OBB files, the Data files, or both. Give the pack a name, choose where to save it, then tap Pack. The app checks every file when it is done.",
         "Share the pack file, or keep it as your backup.",
         "To put the files back, open the Restore tab and pick the pack. If the pack was made for a different version of the game, the app warns you first — read it before you tap Restore anyway.",
         "For files that are already there, choose Replace or Skip — or Replace all and let it finish on its own."
       ],
-      "versionCode": 9,
-      "versionName": "0.9",
+      "versionCode": 10,
+      "versionName": "0.10",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4",
-      "whatsNew": "Dark mode, haptic feedback and offline-first packing and restore — pack, share and verify game files with SHA-256 checks, no connection needed.",
+      "whatsNew": "Easier to start: a short welcome guide in plain words, Pack a game in one tap with your way in remembered, empty screens that offer a next step, and Help in Settings — restore safety, Drive backup by sharing, and offline.",
       "why": [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
         "Every file in a pack is checked with a fingerprint (SHA-256), so a broken or half-downloaded pack is caught before it touches your game.",
@@ -77,7 +77,7 @@
     {
       "apkSizeBytes": 570271,
       "description": "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.16/CJHub.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.17/CJHub.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub-v2.png",
       "id": "ziijhayhub",
       "minAndroid": "8.0",
@@ -89,18 +89,18 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-4.png"
       ],
-      "sha256": "7d1aedb24f4fc7c2de188ce8f0e0b79253831883f247a864dd59bf0477e5222c",
+      "sha256": "a6eabe17c334b5c9391bb0a97f48914fef79e9e588f43fc5152acc9d7962bf07",
       "tagline": "All of CJVFX's apps in one place.",
       "tutorial": [
         "Open CJ Hub and browse the app list.",
         "Tap an app to read what it is for and how to use it.",
         "Tap Install to download the app, or Open if you already have it.",
-        "When an update is ready, the app shows an Update found card — tap Download and install, or Skip for now."
+        "When an update is ready, the app shows an Update found card — tap Update, or Skip for now."
       ],
-      "versionCode": 16,
-      "versionName": "0.16",
+      "versionCode": 17,
+      "versionName": "0.17",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4",
-      "whatsNew": "Dark mode, haptic feedback and offline-first browsing: the Hub now opens instantly from its saved catalogue with no connection, and What's new notes show before every update. Your settings stay.",
+      "whatsNew": "Simpler to use: the Apps tab starts with your one next step, Settings starts with Help, and the same words name the same action everywhere. Works offline — online just makes it better.",
       "why": [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
         "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
@@ -173,16 +173,16 @@
       ]
     },
     {
-      "apkSizeBytes": 520491,
+      "apkSizeBytes": 524587,
       "description": "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.13/Dupe-by-CJVFX-v0.13.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.14/Dupe.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe-v2.png",
       "id": "ziijhaydupe",
       "minAndroid": "8.0",
       "name": "Dupe by CJVFX",
       "package": "com.cjd.ziijhaydupe",
       "screenshots": [],
-      "sha256": "62184255c81e0e7f6b8aba01b9d2eb88e2f4df883d6e302188481af05538ab18",
+      "sha256": "4e4b85c05e5fba7e8d0b800a2eb8fa34588a603f5c9cb9880dbfbf9f0e53477c",
       "tagline": "Find exact copies of the same file and remove the extras safely.",
       "tutorial": [
         "Open Dupe by CJVFX and choose the way in: Normal if your phone is not rooted, Shizuku if you use the Shizuku app, or Root if your phone is rooted. Normal mode is enough for most phones.",
@@ -191,10 +191,10 @@
         "Check the copies marked for removal, then tap Remove. One copy in every group always stays. In Normal mode on Android 11 and up, removed files go to the system trash first; in Shizuku and Root modes removal is permanent, so review carefully.",
         "To tidy file names, open the Clean names tab: it previews old name to new name (\"27. You Don't Know Me.mp3\" becomes \"You Don't Know Me.mp3\"), you tick the ones you want, and collisions are skipped and flagged — nothing is ever overwritten."
       ],
-      "versionCode": 13,
-      "versionName": "0.13",
+      "versionCode": 14,
+      "versionName": "0.14",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4",
-      "whatsNew": "Dark mode, haptic feedback and offline-first scanning — find and remove exact copies only (same name and same contents), plus Clean names for messy file names. No connection needed.",
+      "whatsNew": "Easier to use: plain steps and one big Scan button, a short first-run guide, Help in Settings, and friendlier empty screens. Safety unchanged — only the same file (same name and contents) is ever pre-marked.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
         "Safe by design: only files with identical size, identical contents and the same name are marked. Different songs that share a name are different files, identical contents under different names are left alone, and one copy in every group always stays.",
@@ -203,9 +203,9 @@
       ]
     },
     {
-      "apkSizeBytes": 556593,
+      "apkSizeBytes": 560689,
       "description": "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.22/Wake.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.23/Wake.apk",
       "downloadUrlFallback": "https://github.com/ziijhayvfx/ziijhay-apps/releases/download/wake-v0.13/Wake.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/wake.png",
       "id": "ziijhaywake",
@@ -213,7 +213,7 @@
       "name": "Wake by CJVFX",
       "package": "com.cjd.ziijhaywake",
       "screenshots": [],
-      "sha256": "bd62cc6b2b51f90c7958349ed6ca5a389b5597e492d95c7affb870e2672cef2c",
+      "sha256": "03ea566dcbbaa13641382099bc14a17492ab3a1ea415406c506f437df35a3baf",
       "tagline": "Wake up at your stop — sleep on the ride, never past it.",
       "tutorial": [
         "Save your stop: add a place from your current GPS location, drop a pin on the map, or search for it by name. Pick your wake radius — 500 m is a good default.",
@@ -222,10 +222,10 @@
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
         "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place; or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ],
-      "versionCode": 22,
-      "versionName": "0.22",
+      "versionCode": 23,
+      "versionName": "0.23",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4",
-      "whatsNew": "Trip sharing removed — Wake is fully offline-first, no load or server needed. Everything else stays: jeep/bus mode, saved routes, tap-only weather, vibration diagnostics.",
+      "whatsNew": "Simpler to use: one-tap Start trip to your last place, a dismissible guide (re-open in Settings → Help, with the Alarm vibration setting to check), empty screens with the next tap, and Help for the alarm, offline use, permissions, and vibration/sound fixes. Works offline — online just makes it better.",
       "why": [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
         "See the whole ride: the trip map (and a full-screen tappable map) shows C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance. Honest note: the route is a driving-profile guide, so a jeepney or bus may take a slightly different road.",
@@ -234,6 +234,6 @@
       ]
     }
   ],
-  "catalogueVersion": 33,
+  "catalogueVersion": 34,
   "updated": "2026-12-12"
 }
