@@ -108,9 +108,9 @@
       ]
     },
     {
-      "apkSizeBytes": 503668,
+      "apkSizeBytes": 507764,
       "description": "K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.10/K-Task-by-CJVFX-v0.10.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.11/K-Task-by-CJVFX-v0.11.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktask-v2.png",
       "id": "ktaskzj",
       "minAndroid": "8.0",
@@ -121,7 +121,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-2.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-3.png"
       ],
-      "sha256": "93ac1cf5f662a57ae25b5e79e5498e3606db72047bbf8541807df2eb5f3223c1",
+      "sha256": "74ccdc9a8e86e742adab053b7f749fbf21be02ba04a12401dea05db6aa957532",
       "tagline": "Put background apps to sleep and keep your phone fast.",
       "tutorial": [
         "Open K-Task and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
@@ -131,10 +131,10 @@
         "To wake an app, just open it like normal. A slept app stays asleep until you do.",
         "Long-press an app to mark it Safe so it is never slept, or to Kill it — Kill also removes it from Recents on Root and Shizuku."
       ],
-      "versionCode": 10,
-      "versionName": "0.10",
+      "versionCode": 11,
+      "versionName": "0.11",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4",
-      "whatsNew": "Dark mode, haptic feedback and offline-first hibernation — put background apps to sleep with Root, Shizuku, or no root at all, no connection needed. Your Safe list stays.",
+      "whatsNew": "Watch apps fall asleep one by one: the app being stopped pulses, then greys out with an Asleep check the moment it really stops, and the Hibernate bar counts honest progress — Sleeping 3 of 9 — in Root, Shizuku and No root mode. Works offline.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
         "No root needed: on a normal phone, K-Task opens each app's settings page and taps Force stop for you, one app at a time — the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
@@ -234,6 +234,6 @@
       ]
     }
   ],
-  "catalogueVersion": 31,
+  "catalogueVersion": 32,
   "updated": "2026-12-12"
 }
