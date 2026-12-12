@@ -225,7 +225,7 @@
       "versionCode": 21,
       "versionName": "0.21",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4",
-      "whatsNew": "Vibration fix round 2: strongest test buzz tried three ways (alarm, ringtone, plain), full-text guide dialog, vibration diagnostics in Settings (motor, ringer, Do Not Disturb, Battery Saver), and a one-tap button to phone Sound & vibration settings.",
+      "whatsNew": "Jeep/bus trip mode with speed-based ETA, saved routes, and tap-only weather for your stop, plus offline-first trips (cached routes and downloaded maps, labelled cached, never faked). Also vibration fix round 2: strongest test buzz tried three ways, full-text guide, and vibration diagnostics in Settings.",
       "why": [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
         "See the whole ride: the trip map (and a full-screen tappable map) shows C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance. Honest note: the route is a driving-profile guide, so a jeepney or bus may take a slightly different road.",
@@ -234,6 +234,6 @@
       ]
     }
   ],
-  "catalogueVersion": 29,
+  "catalogueVersion": 30,
   "updated": "2026-12-12"
 }
