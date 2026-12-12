@@ -72,7 +72,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask.apk)** · v0.8 · ~476 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
+**[Download K-Task-by-CJVFX-v0.11.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.11/K-Task-by-CJVFX-v0.11.apk)** · v0.11 · ~496 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
 
 ---
 
