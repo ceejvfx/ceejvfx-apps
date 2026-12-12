@@ -71,7 +71,6 @@ Wake is the one app that uses your location, so this section is detailed:
 - **Routes:** when you ask for a road route, the start and destination coordinates are sent to the public OSRM routing server (`router.project-osrm.org`).
 - **Weather (tap-only):** Wake never checks the weather on its own. Only when you tap the weather button does Wake send coordinates (rounded to 4 decimal places) to Open-Meteo (`api.open-meteo.com`) to fetch the current temperature for that place. Open-Meteo handles the request under its [terms](https://open-meteo.com/en/terms). If you never tap weather, nothing is sent to Open-Meteo.
 - OpenStreetMap, Nominatim, and OSRM handle requests under the [OpenStreetMap Foundation privacy policy](https://osmfoundation.org/wiki/Privacy_Policy). Coordinates sent for a route or search can reveal where you are going, so use the offline features (saved places, cached routes, downloaded maps, and the wake alarm itself, which needs no internet) if that matters to you.
-- **Sharing:** a trip snapshot is shared only when you tap Share and pick the receiving app; what you share then is governed by that app. Links that open Google Maps or OpenStreetMap in your browser are only followed when you tap them.
 - Full-screen wake alerts, vibration, sound, boot restart of an active watch, and the Quick Settings tile all operate locally.
 
 ### K-Task by CJVFX (app hibernator)
