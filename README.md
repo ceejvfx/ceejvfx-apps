@@ -18,7 +18,7 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.19/CJHub.apk)** · v0.19 · ~561 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4)
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.20/CJHub.apk)** · v0.20 · ~561 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4)
 
 ---
 
@@ -36,7 +36,7 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download ZiiJhayHatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.12/ZiiJhayHatch.apk)** · v0.12 · ~532 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4)
+**[Download ZiiJhayHatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.13/ZiiJhayHatch.apk)** · v0.13 · ~532 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4)
 
 ---
 
@@ -54,7 +54,7 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download ZiiJhayPack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.12/ZiiJhayPack.apk)** · v0.12 · ~528 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4)
+**[Download ZiiJhayPack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.13/ZiiJhayPack.apk)** · v0.13 · ~528 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4)
 
 ---
 
@@ -72,7 +72,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download K-Task-by-CJVFX-v0.14.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.14/K-Task-by-CJVFX-v0.14.apk)** · v0.14 · ~500 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
+**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.15/KTask.apk)** · v0.15 · ~500 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
 
 ---
 
@@ -90,7 +90,7 @@ Why you need it:
 - Honest on every phone: no root, Shizuku and root each unlock what they truly can, and anything the platform cannot do is labelled as such — never faked
 - Your career in one page: playtime charts, achievements and a notes field for every game, all stored only on your phone
 
-**[Download GxGalaxy-v0.18.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.18/GxGalaxy-v0.18.apk)** · v0.18 · ~25.2 MB · Android 8.0+ · In development — free to try · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4)
+**[Download GxGalaxy.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.19/GxGalaxy.apk)** · v0.19 · ~25.2 MB · Android 8.0+ · In development — free to try · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4)
 
 ---
 
@@ -109,7 +109,7 @@ Why you need it:
 - Clean names tab batch-removes track numbers and copy marks ("27. You Don't Know Me.mp3" → "You Don't Know Me.mp3") with a preview; collisions are skipped, never overwritten
 - Scans and removals keep running in the background with a progress notification while you use other apps
 
-**[Download Dupe-by-CJVFX-v0.16.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.16/Dupe-by-CJVFX-v0.16.apk)** · v0.16 · ~512 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4)
+**[Download Dupe.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.17/Dupe.apk)** · v0.17 · ~512 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4)
 
 ---
 
@@ -128,7 +128,7 @@ Why you need it:
 - Missed-stop rescue if you pass your stop, a Quick Settings tile and opt-in auto-start watch for fast trip starts, and trip stats/history
 - Jeep/bus trip mode with speed-based ETA, saved routes for your regular rides, and tap-only weather for your stop — offline-first, with cached routes labelled cached, never faked
 
-**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.25/Wake.apk)** · v0.25 · ~548 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4)
+**[Download Wake.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.26/Wake.apk)** · v0.26 · ~548 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4)
 
 ---
 
