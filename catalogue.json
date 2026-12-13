@@ -108,9 +108,9 @@
    ]
   },
   {
-   "apkSizeBytes": 520052,
+   "apkSizeBytes": 524148,
    "description": "K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
-   "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.16/KTask.apk",
+   "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.17/KTask.apk",
    "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktask-v2.png",
    "id": "ktaskzj",
    "minAndroid": "8.0",
@@ -121,7 +121,7 @@
     "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-2.png",
     "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktaskzj-3.png"
    ],
-   "sha256": "f21588a252da6d2e3eff3abfee52a914525cdd3f4219f1345249abcb47b09511",
+   "sha256": "c79c5dfe91bf322b141cbabd4899bafc899fb46f996948a2f34654432edfa6ba",
    "tagline": "Put background apps to sleep and keep your phone fast.",
    "tutorial": [
     "Open K-Task and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
@@ -131,10 +131,10 @@
     "To wake an app, just open it like normal. A slept app stays asleep until you do.",
     "Long-press an app to mark it Safe so it is never slept, or to Kill it — Kill also removes it from Recents on Root and Shizuku."
    ],
-   "versionCode": 16,
-   "versionName": "0.16",
+   "versionCode": 17,
+   "versionName": "0.17",
    "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4",
-   "whatsNew": "New: Report a problem — found a bug or have an idea? Open Help and tap Report a problem, describe it, and send it by email or share. Nothing is sent until you tap send in your own app.",
+   "whatsNew": "New: every dialog is redesigned modern — rounded cards with clear buttons, no more classic dialogs. Kill confirmations show a red Kill button, the schedule time picker is a new modern card, and dismissing a card never stops your hibernate run.",
    "why": [
     "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
     "No root needed: on a normal phone, K-Task opens each app's settings page and taps Force stop for you, one app at a time — the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
@@ -234,6 +234,6 @@
    ]
   }
  ],
- "catalogueVersion": 43,
+ "catalogueVersion": 44,
  "updated": "2026-12-13"
 }
