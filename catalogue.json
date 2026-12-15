@@ -239,16 +239,16 @@
       "package": "com.cjd.installfix",
       "tagline": "Fix \"package appears to be invalid\" — then install it for you.",
       "description": "InstallFix reads any APK, split set, or XAPK/APKS bundle — even 3+ GB files, streamed so your phone stays smooth — and names the exact cause behind Android's vague \"package appears to be invalid\": an incomplete download, missing splits, a broken signature, an app built for a newer Android or a different processor, low storage, a signature conflict, or a downgrade. One tap on Fix & Install runs the whole repair chain: assemble splits and bundles with OBB placement, re-sign broken signatures with an on-device key (with a clear warning), install silently via Shizuku or root when available, and verify the result. Progress runs in a notification with step-by-step status, and the completion notification offers Open app or View report. Honest limits: a corrupted download cannot be repaired (InstallFix shows the size and SHA-256 so you can compare and re-download), newer-Android or processor mismatches cannot be forced, and Play Protect blocks are explained, never silently bypassed.",
-      "versionName": "0.1",
-      "versionCode": 1,
-      "apkSizeBytes": 104096,
-      "sha256": "6b014add4b4f87d6fcacfdb9758cfbb874cc395d82a11a4c476a0aafe0e64c55",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1/InstallFix.apk",
+      "versionName": "0.1.1",
+      "versionCode": 2,
+      "apkSizeBytes": 108192,
+      "sha256": "c62280749caa385399d530c4dea25207403b8a2417e7d6d554634f276b6cf708",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.1/InstallFix.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/installfix.png",
       "screenshots": [],
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1/InstallFix_Demo.mp4",
       "minAndroid": "8.0",
-      "whatsNew": "New app in the family: InstallFix fixes \"package appears to be invalid\" and other install failures. Pick an APK, see the exact cause, tap Fix & Install — split sets and XAPK bundles are assembled, broken signatures re-signed with a warning, and installs run silently via Shizuku or root with live notification progress.",
+      "whatsNew": "v0.1.1 fixes the repeating confirmation dialog: after tapping \"Re-sign & install\" the dialog could appear again and again while the fix was already running. Confirmations now latch and dismiss immediately, so each dialog appears exactly once per install. Everything else is unchanged: exact \"package appears to be invalid\" diagnosis, one-tap Fix & Install, silent installs via Shizuku or root, and background progress notifications.",
       "why": [
         "Know the real cause: Android hides many failures behind one vague message. InstallFix checks the zip structure, manifest, signature schemes, splits, processor and storage, and names the exact cause in plain language.",
         "One tap fixes everything it can: splits and bundles are assembled, OBB data placed, broken signatures re-signed with an on-device key, downgrade flags applied via Shizuku or root — each step shown live, failures fall through to the next fix, and the final report says what worked.",
@@ -264,6 +264,6 @@
       ]
     }
   ],
-  "catalogueVersion": 47,
+  "catalogueVersion": 48,
   "updated": "2026-12-16"
 }
