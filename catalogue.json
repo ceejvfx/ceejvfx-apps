@@ -262,8 +262,36 @@
         "If the old app must be uninstalled first (signature conflict), InstallFix warns you about data loss and asks before doing anything.",
         "When it finishes, tap Open app or View report in the notification. Your install history stays on your phone."
       ]
+    },
+    {
+      "id": "apkextract",
+      "name": "ApkExtract by CJVFX",
+      "package": "com.cjd.apkextract",
+      "tagline": "Extract the APK of any installed app on your phone.",
+      "description": "ApkExtract by CJVFX lists the apps installed on your phone and saves their APK files to Downloads/ApkExtract, so you can back them up or share them. Apps that use split APKs can be extracted whole as a .apks bundle, and you can long-press to extract several apps in one go. It is tiny, works offline, and needs no root.",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "minAndroid": "8.0",
+      "apkSizeBytes": 41729,
+      "sha256": "99fcc05f78e72eea12718584aaf1ea9069dd8bdbc2c4dcfdfcfb7fc7e6ecb6c0",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/apkextract-v0.1.0/ApkExtract.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/apkextract.png",
+      "screenshots": [],
+      "whatsNew": "First release. Extract any installed app's APK to Downloads/ApkExtract, split APKs whole as .apks, multi-select extraction, share, search, and user/system filters. In-app updates with Update now / Later.",
+      "why": [
+        "Back up an app's APK before uninstalling or updating it.",
+        "Share an app with a friend without re-downloading it.",
+        "Split apps are extracted whole as a .apks bundle, not just the base file.",
+        "Tiny and offline: about 41 KB, no root, internet only for update checks."
+      ],
+      "tutorial": [
+        "Open ApkExtract and find the app in the list. Use search, or the User apps / System / All tabs.",
+        "Tap the app, then tap Extract APK. Split apps offer Extract all splits (.apks) so nothing is missing.",
+        "The file is saved to Downloads/ApkExtract. Tap Share on the Done screen to send it.",
+        "Long-press apps to select several, then tap Extract selected."
+      ]
     }
   ],
-  "catalogueVersion": 50,
-  "updated": "2026-12-19"
+  "catalogueVersion": 51,
+  "updated": "2026-12-25"
 }
