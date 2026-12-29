@@ -2,6 +2,7 @@
   "apps": [
     {
       "apkSizeBytes": 557041,
+      "category": "Tools",
       "description": "Hatch by CJVFX opens ZIP files on phones that are almost out of space. A normal extractor needs room for the ZIP and for everything inside it, all at the same time. Hatch by CJVFX works the other way: as each file comes out and is checked, the ZIP itself gets smaller, so the space is freed while it works. When it is done, the ZIP is used up and all of its files are on your phone.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.17/Hatch.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/hatch-v2.png",
@@ -37,6 +38,7 @@
     },
     {
       "apkSizeBytes": 552871,
+      "category": "Tools",
       "description": "Pack by CJVFX takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, Pack by CJVFX puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.17/Pack.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/pack-v2.png",
@@ -75,10 +77,11 @@
       ]
     },
     {
-      "apkSizeBytes": 586726,
+      "apkSizeBytes": 653652,
+      "category": "Productivity",
       "description": "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.24/CJHub.apk",
-      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub-v2.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.25/CJHub.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub-v3.png",
       "id": "ziijhayhub",
       "minAndroid": "8.0",
       "name": "CJ Hub",
@@ -89,7 +92,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-4.png"
       ],
-      "sha256": "e3cc02f780b2b67569191be02b4e75acf1272386b9497897527b46495dbd7361",
+      "sha256": "a177e32e999178d90abf8524a76ad65967082baadaafecd1f45567932bb9c245",
       "tagline": "All of CJVFX's apps in one place.",
       "tutorial": [
         "Open CJ Hub and browse the app list.",
@@ -97,10 +100,10 @@
         "Tap Install to download the app, or Open if you already have it.",
         "When an update is ready, the app shows an Update found card — tap Update, or Skip for now."
       ],
-      "versionCode": 24,
-      "versionName": "0.24",
+      "versionCode": 25,
+      "versionName": "0.25",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4",
-      "whatsNew": "Updates now happen fully inside the app — no browser. Tap Update now and the update downloads right in the app with a progress bar, MB counter and a Cancel button; the file is verified (size + fingerprint) before installing, and if Android asks for a one-time allow-installs permission the app guides you and continues by itself when you come back. Update now / Later, What's New, once-a-day Later snooze, manual Check for updates and silent offline checks are unchanged, and update prompts still never interrupt running work.",
+      "whatsNew": "CJ HUB has a new look — the CJVFX AMOLED design: deep black, electric purple and blue, with the new CJ monogram icon and splash. Home shows every CJVFX app in a grid under a welcome banner, Apps searches and filters the catalogue by category, Updates compares installed and catalogue versions with update notes, Downloads shows real progress with percent, megabytes and speed, and Profile carries the developer, portfolio, GitHub and contact links. Updates still happen entirely inside the app: Update now downloads with progress and Cancel, verifies size and SHA-256 fingerprint, then installs — no browser. Later snoozes a day, manual Check for updates ignores the snooze, and everything works offline from the saved catalogue with an offline label.",
       "why": [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
         "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
@@ -109,6 +112,7 @@
     },
     {
       "apkSizeBytes": 528244,
+      "category": "Productivity",
       "description": "K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping. It works three ways: with Root, with Shizuku, or with No root at all, where it taps Force stop on each app's own settings page for you, one app at a time.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.19/KTask.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktask-v2.png",
@@ -144,6 +148,7 @@
     },
     {
       "apkSizeBytes": 26482443,
+      "category": "Media",
       "description": "In development — early build, free to try. Gx Galaxy is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. The few things a phone simply cannot do are stated plainly in the app instead of being faked. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.23/GxGalaxy.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gxgalaxy.png",
@@ -174,6 +179,7 @@
     },
     {
       "apkSizeBytes": 540971,
+      "category": "Tools",
       "description": "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.21/Dupe.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe-v2.png",
@@ -204,6 +210,7 @@
     },
     {
       "apkSizeBytes": 585265,
+      "category": "Productivity",
       "description": "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.32/Wake.apk",
       "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.31/Wake.apk",
@@ -235,6 +242,7 @@
     },
     {
       "apkSizeBytes": 120480,
+      "category": "Tools",
       "description": "InstallFix reads any APK, split set, or XAPK/APKS bundle — even 3+ GB files, streamed so your phone stays smooth — and names the exact cause behind Android's vague \"package appears to be invalid\": an incomplete download, missing splits, a broken signature, an app built for a newer Android or a different processor, low storage, a signature conflict, or a downgrade. One tap on Fix & Install runs the whole repair chain: assemble splits and bundles with OBB placement, re-sign broken signatures with an on-device key (with a clear warning), install silently via Shizuku or root when available, and verify the result. Progress runs in a notification with step-by-step status, and the completion notification offers Open app or View report. Honest limits: a corrupted download cannot be repaired (InstallFix shows the size and SHA-256 so you can compare and re-download), newer-Android or processor mismatches cannot be forced, and Play Protect blocks are explained, never silently bypassed.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.3/InstallFix.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/installfix.png",
@@ -265,6 +273,7 @@
     },
     {
       "apkSizeBytes": 41729,
+      "category": "Tools",
       "description": "ApkExtract by CJVFX lists the apps installed on your phone and saves their APK files to Downloads/ApkExtract, so you can back them up or share them. Apps that use split APKs can be extracted whole as a .apks bundle, and you can long-press to extract several apps in one go. It is tiny, works offline, and needs no root.",
       "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/apkextract-v0.1.0/ApkExtract.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/apkextract.png",
@@ -292,16 +301,17 @@
       ]
     },
     {
-      "apkSizeBytes": 41729,
+      "apkSizeBytes": 70401,
+      "category": "Tools",
       "description": "AmpCheck by CJVFX shows your live battery current in mA on a smooth graph, with a watts estimate, battery level, voltage, temperature and health. Run the 60-second Charger Test to rate any charger or cable Weak, Normal or Fast, save named results, and compare them in History. It is tiny, works offline, and needs no root. Readings come from the phone battery sensor, so accuracy depends on the phone; phones that do not report current show an honest unsupported state.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.1.0/AmpCheck.apk",
-      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ampcheck.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.0/AmpCheck.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ampcheck-v2.png",
       "id": "ampcheck",
       "minAndroid": "8.0",
       "name": "AmpCheck by CJVFX",
       "package": "com.cjd.ampcheck",
       "screenshots": [],
-      "sha256": "3d5bc7aacc301d5792fe7a30845f00791ae8a25bbeaa9b00152848144d80f23c",
+      "sha256": "a0f4b74ee0ef2d2c103009e4ff911a609e79e98964c3ddef1d07e5f59ca8930b",
       "tagline": "See how fast your phone is really charging.",
       "tutorial": [
         "Open AmpCheck and plug in your charger. Positive mA means charging; negative means the phone is using battery.",
@@ -310,9 +320,9 @@
         "Compare saved chargers and cables in History, and share a result as proof.",
         "If charging shows negative on your phone, turn on Invert sign in Settings."
       ],
-      "versionCode": 1,
-      "versionName": "0.1.0",
-      "whatsNew": "First release. Live battery current graph (1, 5 and 15 minutes), watts estimate, battery details, 60-second Charger Test with Weak / Normal / Fast verdict, saved test history with share, full and hot battery alerts, invert-sign calibration, and honest unsupported-phone detection. In-app updates with Update now / Later.",
+      "versionCode": 2,
+      "versionName": "0.2.0",
+      "whatsNew": "New CJVFX Premium AMOLED design. Home gauge dashboard with battery level, charging current in A and mA, voltage, temperature, health estimate and charging speed. Graph with current, temperature and voltage charts (1h, 6h, 1d, 1w) from samples stored on your phone. Honest Battery Health estimate with method explained, or N/A when your phone does not expose capacity data. More Features: Battery Info, Charge Alarm, Power Monitor and Battery Saver guidance. Redesigned Settings with themes, alert thresholds and clear history. 60-second Charger Test and saved history kept from before. Real readings only, works offline, no root.",
       "why": [
         "Check if a charger or cable is really fast before you buy or sell it.",
         "Live mA graph with average, peak and lowest, not just a single number.",
@@ -321,6 +331,6 @@
       ]
     }
   ],
-  "catalogueVersion": 52,
+  "catalogueVersion": 53,
   "updated": "2026-12-29"
 }
