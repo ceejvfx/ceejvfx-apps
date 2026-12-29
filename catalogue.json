@@ -80,7 +80,7 @@
       "apkSizeBytes": 1211520,
       "category": "Productivity",
       "description": "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.29/CJHub.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.30/CJHub.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub-v4.png",
       "id": "ziijhayhub",
       "minAndroid": "8.0",
@@ -92,7 +92,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/cjhub-v027-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/cjhub-v027-4.png"
       ],
-      "sha256": "98a11c0981658e46e1d7b6e6a31bc6c6bd39f3f78614127e8bb59d40f509b399",
+      "sha256": "6e9790efda284f985cf8030b5df6673c9177680d25b4cee8bd3a30c468074342",
       "tagline": "All of CJVFX's apps in one place.",
       "tutorial": [
         "Open CJ Hub and browse the app list.",
@@ -101,10 +101,10 @@
         "When an update is ready, the app shows an Update found card — tap Update, or Skip for now.",
         "To remove an app, tap Uninstall on its page (or the trash icon in the list) and confirm on Android's screen."
       ],
-      "versionCode": 29,
-      "versionName": "0.29",
+      "versionCode": 30,
+      "versionName": "0.30",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.29/CJHub_Ad_Animated.mp4",
-      "whatsNew": "Uninstall button for every installed CJVFX app — on its page, in the Apps list, Updates and Downloads. Android confirms the removal, and the Hub refreshes the app's state when you come back. Floating iOS-style pill bottom nav, swipe left/right between main tabs, double-back and animations kept.",
+      "whatsNew": "Uninstall is fixed: CJ Hub now holds Android's delete permission, so tapping Uninstall really opens Android's uninstall screen (with fallbacks if a phone refuses the first route). The result now shows as a large pill above the floating nav instead of a small toast over it. The NEW badge is bigger and readable, and it clears as soon as you open the app's page, install or uninstall it — no small leftover text. Floating nav, swipe between tabs, double-back to exit, animations and theme are kept.",
       "why": [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
         "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
@@ -347,6 +347,6 @@
       ]
     }
   ],
-  "catalogueVersion": 62,
+  "catalogueVersion": 63,
   "updated": "2026-12-29"
 }
