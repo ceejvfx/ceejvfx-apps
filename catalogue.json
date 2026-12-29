@@ -115,7 +115,7 @@
       "apkSizeBytes": 964801,
       "category": "Productivity",
       "description": "K-Task by CJVFX puts the apps you pick to sleep so they stop using battery and memory in the background until you open them again. Premium AMOLED dashboard with a live memory gauge, real battery and RAM readings, App List with All/User/System, Running Apps, and Statistics from your real hibernate history. Works with Root, Shizuku, or No root. Every number is real or marked N/A.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.23/KTask.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.24/KTask.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktask-v3.png",
       "id": "ktaskzj",
       "minAndroid": "8.0",
@@ -127,7 +127,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktask-v020-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktask-v020-4.png"
       ],
-      "sha256": "517e04f81bbf3f980c4f618ec3378aa5d2447854de195ed01c39835ee0766992",
+      "sha256": "c04ae5d127216c1acf052948830ef60680cda7c332bf8eaa28985909fe406845",
       "tagline": "Hibernate. Save Battery. Boost Performance.",
       "tutorial": [
         "Open K-Task and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
@@ -137,10 +137,10 @@
         "To wake an app, just open it like normal. A slept app stays asleep until you do.",
         "Long-press an app to mark it Safe so it is never slept, or to Kill it — Kill also removes it from Recents on Root and Shizuku."
       ],
-      "versionCode": 23,
-      "versionName": "0.23",
+      "versionCode": 24,
+      "versionName": "0.24",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.22/KTask_Ad_Animated.mp4",
-      "whatsNew": "Layout fix: app rows no longer hide under the Hibernate bar, toasts sit above it, and status chips no longer clip at large font sizes.",
+      "whatsNew": "Floating pill nav: new iOS-style floating rounded pill bottom navigation floats above the gesture bar with a sliding selected-tab indicator. App rows, toasts and the Hibernate bar clear the pill, splash covers the nav, and swipe, double-Back and theme same-screen behaviour are preserved.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
         "No root needed: on a normal phone, K-Task opens each app's settings page and taps Force stop for you, one app at a time — the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
@@ -353,6 +353,6 @@
       ]
     }
   ],
-  "catalogueVersion": 71,
+  "catalogueVersion": 72,
   "updated": "2026-12-29"
 }
