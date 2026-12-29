@@ -183,7 +183,7 @@
       "apkSizeBytes": 689297,
       "category": "Tools",
       "description": "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.25/Dupe.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.26/Dupe.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe-v3.png",
       "id": "ziijhaydupe",
       "minAndroid": "8.0",
@@ -196,7 +196,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-4.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-5.png"
       ],
-      "sha256": "c62557151f2310eebeefebc9dea35e4f2984d255d3821a532b9970af576d9742",
+      "sha256": "59700ebd3aa22a1b995463947af3bc85c89110421689bb100836b4b4803e6308",
       "tagline": "Find and remove exact duplicate files. A cleaner storage. A smoother phone.",
       "tutorial": [
         "Open Dupe by CJVFX. The splash shows Start Scan — tap it, tap anywhere to skip to Home, or wait a moment.",
@@ -206,10 +206,10 @@
         "Tap Remove Selected or Delete Duplicates and confirm. In Normal mode on Android 11 and up, removed files go to the system trash first; Shizuku/Root removal is permanent.",
         "Clean names is one tap from Home, Results, History or Settings: preview old name to new name, tick what you want, collisions are skipped — nothing is overwritten."
       ],
-      "versionCode": 25,
-      "versionName": "0.25",
+      "versionCode": 26,
+      "versionName": "0.26",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.24/Dupe_Ad.mp4",
-      "whatsNew": "Layout fix: Scan Files ring text now shows in full, content no longer hides under the floating bottom nav on any tab, nav labels and top bar fit at any font size.",
+      "whatsNew": "Floating pill nav: new iOS-style floating rounded pill bottom navigation floats above the gesture bar with a sliding selected-tab indicator. Content clears the pill on every tab, splash covers the nav, exact-duplicate safety rules are unchanged, and swipe, double-Back and theme same-screen behaviour are preserved.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
         "Safe by design: only files with identical size, identical contents and the same name are marked. Different songs that share a name are different files, identical contents under different names are left alone, and one copy in every group always stays.",
@@ -353,6 +353,6 @@
       ]
     }
   ],
-  "catalogueVersion": 72,
+  "catalogueVersion": 73,
   "updated": "2026-12-29"
 }
