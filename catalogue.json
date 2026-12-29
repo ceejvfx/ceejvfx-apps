@@ -317,10 +317,10 @@
       ]
     },
     {
-      "apkSizeBytes": 1266604,
+      "apkSizeBytes": 1270700,
       "category": "Tools",
       "description": "AmpCheck by CJVFX shows your live battery current in mA on a smooth graph, with a watts estimate, battery level, voltage, temperature and health. Run the 60-second Charger Test to rate any charger or cable Weak, Normal or Fast, save named results, and compare them in History. It is tiny, works offline, and needs no root. Readings come from the phone battery sensor, so accuracy depends on the phone; phones that do not report current show an honest unsupported state.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.6/AmpCheck.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.7/AmpCheck.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ampcheck-v3.png",
       "id": "ampcheck",
       "minAndroid": "8.0",
@@ -332,7 +332,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ampcheck-v021-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ampcheck-v021-4.png"
       ],
-      "sha256": "70c6b22243a07bda35010acf7b03c5a68f9e4bdaae38427fe94dc954ac6311e8",
+      "sha256": "3ab84e71852528f9265c205f8421716ceeb42d9ee2e7189231a5f1b4f2cb82fc",
       "tagline": "See how fast your phone is really charging.",
       "tutorial": [
         "Open AmpCheck and plug in your charger. Positive mA means charging; negative means the phone is using battery.",
@@ -341,10 +341,10 @@
         "Compare saved chargers and cables in History, and share a result as proof.",
         "If charging shows negative on your phone, turn on Invert sign in Settings."
       ],
-      "versionCode": 8,
-      "versionName": "0.2.6",
+      "versionCode": 9,
+      "versionName": "0.2.7",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck_Ad_Animated.mp4",
-      "whatsNew": "Layout fix: metric card labels and values now auto-fit instead of clipping on narrow screens and large font sizes.",
+      "whatsNew": "Floating pill nav: new iOS-style floating rounded pill bottom navigation floats above the gesture bar with a sliding selected-tab indicator. Content clears the pill on every screen, splash covers the nav, and swipe, double-Back and theme same-screen behaviour are preserved.",
       "why": [
         "Check if a charger or cable is really fast before you buy or sell it.",
         "Live mA graph with average, peak and lowest, not just a single number.",
@@ -353,6 +353,6 @@
       ]
     }
   ],
-  "catalogueVersion": 67,
+  "catalogueVersion": 68,
   "updated": "2026-12-29"
 }
