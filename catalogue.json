@@ -29,7 +29,7 @@
       ],
       "versionCode": 20,
       "versionName": "0.20",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.20/Hatch_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch_Ad.mp4",
       "whatsNew": "Theme fix: changing Theme or Dark Mode now stays on the same tab and scroll position instead of returning Home, the Dark Mode switch no longer reverts your pick, and Light mode is fully readable across screens, dialogs and navigation.",
       "why": [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
@@ -67,7 +67,7 @@
       ],
       "versionCode": 21,
       "versionName": "0.21",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.21/Pack_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack_Ad.mp4",
       "whatsNew": "Theme fix: theme and accent changes stay where you are instead of returning Home, and Light mode headings, selected rows and accents are fully readable.",
       "why": [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
@@ -138,7 +138,7 @@
       ],
       "versionCode": 22,
       "versionName": "0.22",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.22/KTask_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask_Ad.mp4",
       "whatsNew": "Theme fix: theme changes keep your tab, scroll and open sections with no splash replay, and Light mode banners and heroes are fully readable.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
@@ -169,7 +169,7 @@
       ],
       "versionCode": 25,
       "versionName": "0.25",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.25/GxGalaxy_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4",
       "whatsNew": "Theme fix: theme and accent changes return to the same page instead of Home, and Light mode picker buttons and wallpaper lobby are readable.",
       "why": [
         "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
@@ -200,7 +200,7 @@
       ],
       "versionCode": 23,
       "versionName": "0.23",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.23/Dupe_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4",
       "whatsNew": "Theme fix: appearance and accent changes stay in Settings instead of returning Home, and Light mode accents pass contrast. Duplicate safety rules unchanged.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
@@ -232,7 +232,7 @@
       ],
       "versionCode": 34,
       "versionName": "0.34",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.34/Wake_Ad.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4",
       "whatsNew": "Theme fix: Light mode default violet accent no longer invisible, theme changes stay in Settings, and dialog buttons follow your accent.",
       "why": [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
@@ -263,7 +263,7 @@
       ],
       "versionCode": 6,
       "versionName": "0.1.5",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.5/InstallFix_Demo.mp4",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1/InstallFix_Demo.mp4",
       "whatsNew": "New System / Light / Dark theme setting. Switching theme keeps your place in the flow, and Light mode contrast is fixed.",
       "why": [
         "Know the real cause: Android hides many failures behind one vague message. InstallFix checks the zip structure, manifest, signature schemes, splits, processor and storage, and names the exact cause in plain language.",
@@ -299,7 +299,8 @@
         "Share an app with a friend without re-downloading it.",
         "Split apps are extracted whole as a .apks bundle, not just the base file.",
         "Tiny and offline: about 41 KB, no root, internet only for update checks."
-      ]
+      ],
+      "video": null
     },
     {
       "apkSizeBytes": 1266604,
@@ -335,9 +336,9 @@
         "Save named charger tests and compare them side by side in History.",
         "Tiny and offline: about 1.2 MB, no root, internet only for update checks."
       ],
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck_Ad.mp4"
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck_Ad.mp4"
     }
   ],
-  "catalogueVersion": 58,
+  "catalogueVersion": 59,
   "updated": "2026-12-29"
 }
