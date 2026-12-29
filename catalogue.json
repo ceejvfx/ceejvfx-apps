@@ -42,7 +42,7 @@
       "apkSizeBytes": 1206210,
       "category": "Tools",
       "description": "Pack by CJVFX takes a game's files — the big folders inside Android/data and Android/obb — and squeezes them into one pack file. You can share that pack with a friend or keep it as your own backup. On the other phone, Pack by CJVFX puts the files back in the right folders and checks every single one, so nobody has to download the whole game again.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.21/Pack.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.22/Pack.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/pack-v3.png",
       "id": "ziijhaypack",
       "minAndroid": "8.0",
@@ -54,7 +54,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-v019-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/pack-v019-4.png"
       ],
-      "sha256": "a21849b73adcf671b5587b338c589fe2017287c561188ea03875f31efede05b2",
+      "sha256": "725a165996d104a398e8893ff0fab8814ca130a1d42448d834d7c48db31f4b10",
       "tagline": "Backup. Restore. Play.",
       "tutorial": [
         "Open Pack by CJVFX and tap Pack.",
@@ -65,10 +65,10 @@
         "To put the files back, open the Restore tab and pick the pack. If the pack was made for a different version of the game, the app warns you first — read it before you tap Restore anyway.",
         "For files that are already there, choose Replace or Skip — or Replace all and let it finish on its own."
       ],
-      "versionCode": 21,
-      "versionName": "0.21",
+      "versionCode": 22,
+      "versionName": "0.22",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.21/Pack_Ad_Animated.mp4",
-      "whatsNew": "Theme fix: theme and accent changes stay where you are instead of returning Home, and Light mode headings, selected rows and accents are fully readable.",
+      "whatsNew": "Floating pill nav: new iOS-style floating rounded pill bottom navigation floats above the gesture bar with a sliding selected-tab indicator. Content clears the pill on every screen, splash covers the nav, and swipe, double-Back and theme same-screen behaviour are preserved.",
       "why": [
         "Game data can be many gigabytes. Downloading it again is slow and eats mobile data.",
         "Every file in a pack is checked with a fingerprint (SHA-256), so a broken or half-downloaded pack is caught before it touches your game.",
@@ -353,6 +353,6 @@
       ]
     }
   ],
-  "catalogueVersion": 70,
+  "catalogueVersion": 71,
   "updated": "2026-12-29"
 }
