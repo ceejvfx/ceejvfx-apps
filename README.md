@@ -22,7 +22,7 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.27/CJHub.apk)** · v0.27 · ~1.2 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.27/CJHub_Ad.mp4)
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.27/CJHub.apk)** · v0.27 · ~1.2 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.28/CJHub_Ad_Animated.mp4)
 
 ---
 
@@ -42,7 +42,7 @@ Why you need it:
 - Save named charger tests and compare them side by side in History
 - Invert Sign calibration for phones that report charging current backwards
 
-**[Download AmpCheck.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck.apk)** · v0.2.1 · ~1.2 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck_Ad.mp4)
+**[Download AmpCheck.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck.apk)** · v0.2.1 · ~1.2 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck_Ad_Animated.mp4)
 
 ---
 
@@ -62,7 +62,7 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch.apk)** · v0.18 · ~525 KB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch_Ad.mp4)
+**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch.apk)** · v0.18 · ~525 KB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.20/Hatch_Ad_Animated.mp4)
 
 ---
 
@@ -82,7 +82,7 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack.apk)** · v0.19 · ~1.15 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack_Ad.mp4)
+**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack.apk)** · v0.19 · ~1.15 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.21/Pack_Ad_Animated.mp4)
 
 ---
 
@@ -102,7 +102,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask.apk)** · v0.20 · ~930 KB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask_Ad.mp4)
+**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask.apk)** · v0.20 · ~930 KB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.22/KTask_Ad_Animated.mp4)
 
 ---
 
