@@ -179,29 +179,36 @@
       ]
     },
     {
-      "apkSizeBytes": 549163,
+      "apkSizeBytes": 685201,
       "category": "Tools",
       "description": "Dupe by CJVFX finds copies of the same file on your phone \u2014 even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" \u2014 and removes the extra copies safely. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.23/Dupe.apk",
-      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe-v2.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.24/Dupe.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe-v3.png",
       "id": "ziijhaydupe",
       "minAndroid": "8.0",
       "name": "Dupe by CJVFX",
       "package": "com.cjd.ziijhaydupe",
-      "screenshots": [],
-      "sha256": "271fd8c75911fcc4f9e5b163376540ed2a2c0a87589dbc77d63f0cd7da657e7a",
-      "tagline": "Find exact copies of the same file and remove the extras safely.",
-      "tutorial": [
-        "Open Dupe by CJVFX and choose the way in: Normal if your phone is not rooted, Shizuku if you use the Shizuku app, or Root if your phone is rooted. Normal mode is enough for most phones.",
-        "Tap Scan. The app looks through your music, photos, videos and downloads \u2014 and any folder you pick. You can leave the app while it works; the progress stays in the notification.",
-        "Look at the groups it finds. Each group is copies of exactly the same file, and one copy is suggested to keep \u2014 usually the one with the cleanest name.",
-        "Check the copies marked for removal, then tap Remove. One copy in every group always stays. In Normal mode on Android 11 and up, removed files go to the system trash first; in Shizuku and Root modes removal is permanent, so review carefully.",
-        "To tidy file names, open the Clean names tab: it previews old name to new name (\"27. You Don't Know Me.mp3\" becomes \"You Don't Know Me.mp3\"), you tick the ones you want, and collisions are skipped and flagged \u2014 nothing is ever overwritten."
+      "screenshots": [
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-1.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-2.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-3.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-4.png",
+        "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-5.png"
       ],
-      "versionCode": 23,
-      "versionName": "0.23",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.11/Dupe_Ad.mp4",
-      "whatsNew": "Theme fix: appearance and accent changes stay in Settings instead of returning Home, and Light mode accents pass contrast. Duplicate safety rules unchanged.",
+      "sha256": "526c668dd96a76d0cfd0f3a1681baceca2ef1ac8a6c8824a116017acae114f64",
+      "tagline": "Find and remove exact duplicate files. A cleaner storage. A smoother phone.",
+      "tutorial": [
+        "Open Dupe by CJVFX. The splash shows Start Scan \u2014 tap it, tap anywhere to skip to Home, or wait a moment.",
+        "On Home, check Scan Scope (Internal Storage, SD Card if present, Downloads), then tap the big Scan Files ring. Choose Normal, Shizuku or Root in Settings if needed \u2014 Normal is enough for most phones.",
+        "Watch the scanning screen for the real percent and counts. Cancel asks first; scanning never removes anything.",
+        "In Results, open a group to see Group Details and locations. Only exact copies (same name AND same contents) are marked; one copy always stays. Select All marks exact extras only.",
+        "Tap Remove Selected or Delete Duplicates and confirm. In Normal mode on Android 11 and up, removed files go to the system trash first; Shizuku/Root removal is permanent.",
+        "Clean names is one tap from Home, Results, History or Settings: preview old name to new name, tick what you want, collisions are skipped \u2014 nothing is overwritten."
+      ],
+      "versionCode": 24,
+      "versionName": "0.24",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.24/Dupe_Ad.mp4",
+      "whatsNew": "New board design: splash, Home Scan Files ring with Scan Scope, scanning screen with real percent, Results with Select All, Group Details with safety shield, History in bottom nav. Theme changes stay on same screen/scroll, light mode readable. Safety unchanged: only same name AND same contents count, one copy always stays.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
         "Safe by design: only files with identical size, identical contents and the same name are marked. Different songs that share a name are different files, identical contents under different names are left alone, and one copy in every group always stays.",
@@ -293,14 +300,14 @@
       ],
       "versionCode": 3,
       "versionName": "0.1.2",
+      "video": null,
       "whatsNew": "Theme fix: System / Light / Dark segmented control, switching keeps your tab, search and selection and reopens Settings, window bars follow the theme.",
       "why": [
         "Back up an app's APK before uninstalling or updating it.",
         "Share an app with a friend without re-downloading it.",
         "Split apps are extracted whole as a .apks bundle, not just the base file.",
         "Tiny and offline: about 41 KB, no root, internet only for update checks."
-      ],
-      "video": null
+      ]
     },
     {
       "apkSizeBytes": 1266604,
@@ -329,16 +336,16 @@
       ],
       "versionCode": 7,
       "versionName": "0.2.5",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck_Ad_Animated.mp4",
       "whatsNew": "Theme fix: picking a theme stays in Settings at the same scroll instead of returning Home, and Light mode is fully readable on every screen and dialog. Root Battery Health kept.",
       "why": [
         "Check if a charger or cable is really fast before you buy or sell it.",
         "Live mA graph with average, peak and lowest, not just a single number.",
         "Save named charger tests and compare them side by side in History.",
         "Tiny and offline: about 1.2 MB, no root, internet only for update checks."
-      ],
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck_Ad_Animated.mp4"
+      ]
     }
   ],
-  "catalogueVersion": 60,
+  "catalogueVersion": 61,
   "updated": "2026-12-29"
 }
