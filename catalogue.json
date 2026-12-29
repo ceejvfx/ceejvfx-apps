@@ -77,11 +77,11 @@
       ]
     },
     {
-      "apkSizeBytes": 653652,
+      "apkSizeBytes": 1207424,
       "category": "Productivity",
       "description": "CJ Hub is the front door for all of CJVFX's apps. It lists every app he has made, explains what each one is for in simple words, shows a step-by-step guide for each, and keeps them up to date — when a newer version of an app comes out, the Hub shows you what is new and offers the update.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.25/CJHub.apk",
-      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub-v3.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.26/CJHub.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/cjhub-v4.png",
       "id": "ziijhayhub",
       "minAndroid": "8.0",
       "name": "CJ Hub",
@@ -92,7 +92,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hub-4.png"
       ],
-      "sha256": "a177e32e999178d90abf8524a76ad65967082baadaafecd1f45567932bb9c245",
+      "sha256": "3b9353950224f2f092b682df52c3d744cc2c3cb7b82e5ade1073d63c130e83e2",
       "tagline": "All of CJVFX's apps in one place.",
       "tutorial": [
         "Open CJ Hub and browse the app list.",
@@ -100,10 +100,10 @@
         "Tap Install to download the app, or Open if you already have it.",
         "When an update is ready, the app shows an Update found card — tap Update, or Skip for now."
       ],
-      "versionCode": 25,
-      "versionName": "0.25",
+      "versionCode": 26,
+      "versionName": "0.26",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4",
-      "whatsNew": "CJ HUB has a new look — the CJVFX AMOLED design: deep black, electric purple and blue, with the new CJ monogram icon and splash. Home shows every CJVFX app in a grid under a welcome banner, Apps searches and filters the catalogue by category, Updates compares installed and catalogue versions with update notes, Downloads shows real progress with percent, megabytes and speed, and Profile carries the developer, portfolio, GitHub and contact links. Updates still happen entirely inside the app: Update now downloads with progress and Cancel, verifies size and SHA-256 fingerprint, then installs — no browser. Later snoozes a day, manual Check for updates ignores the snooze, and everything works offline from the saved catalogue with an offline label.",
+      "whatsNew": "Strict CJVFX Design System board match: exact board CJ monogram icon, splash circuit artwork, welcome banner, My Apps, All Apps, app detail, Downloads, Updates, About/Profile, dialogs and bottom nav matched screen by screen to the blueprint. Real catalogue data, offline cache, SHA-256 verified downloads and in-app Update now/Later kept.",
       "why": [
         "One small app to install, and every CJVFX app is inside: what it does, why you need it, and how to use it.",
         "Updates in one place: the Hub checks for newer versions and shows the What's new notes before you download.",
@@ -301,17 +301,17 @@
       ]
     },
     {
-      "apkSizeBytes": 70401,
+      "apkSizeBytes": 1250220,
       "category": "Tools",
       "description": "AmpCheck by CJVFX shows your live battery current in mA on a smooth graph, with a watts estimate, battery level, voltage, temperature and health. Run the 60-second Charger Test to rate any charger or cable Weak, Normal or Fast, save named results, and compare them in History. It is tiny, works offline, and needs no root. Readings come from the phone battery sensor, so accuracy depends on the phone; phones that do not report current show an honest unsupported state.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.0/AmpCheck.apk",
-      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ampcheck-v2.png",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ampcheck-v3.png",
       "id": "ampcheck",
       "minAndroid": "8.0",
       "name": "AmpCheck by CJVFX",
       "package": "com.cjd.ampcheck",
       "screenshots": [],
-      "sha256": "a0f4b74ee0ef2d2c103009e4ff911a609e79e98964c3ddef1d07e5f59ca8930b",
+      "sha256": "208c5d08d191dd379c26838442b06e75648d2e7d6566b1823a62c62e91c8ed1e",
       "tagline": "See how fast your phone is really charging.",
       "tutorial": [
         "Open AmpCheck and plug in your charger. Positive mA means charging; negative means the phone is using battery.",
@@ -320,17 +320,17 @@
         "Compare saved chargers and cables in History, and share a result as proof.",
         "If charging shows negative on your phone, turn on Invert sign in Settings."
       ],
-      "versionCode": 2,
-      "versionName": "0.2.0",
-      "whatsNew": "New CJVFX Premium AMOLED design. Home gauge dashboard with battery level, charging current in A and mA, voltage, temperature, health estimate and charging speed. Graph with current, temperature and voltage charts (1h, 6h, 1d, 1w) from samples stored on your phone. Honest Battery Health estimate with method explained, or N/A when your phone does not expose capacity data. More Features: Battery Info, Charge Alarm, Power Monitor and Battery Saver guidance. Redesigned Settings with themes, alert thresholds and clear history. 60-second Charger Test and saved history kept from before. Real readings only, works offline, no root.",
+      "versionCode": 3,
+      "versionName": "0.2.1",
+      "whatsNew": "Strict CJVFX Design System board match: exact board A+bolt icon and splash artwork, Home gauge, Graph, Health, More, Settings, dialogs and bottom nav matched screen by screen to the blueprint. Real battery values only, honest N/A when unsupported, 60-second charger test and history kept. Update now downloads inside the app with progress and Cancel, verifies size and SHA-256, then installs; Later snoozes a day and offline checks stay silent.",
       "why": [
         "Check if a charger or cable is really fast before you buy or sell it.",
         "Live mA graph with average, peak and lowest, not just a single number.",
         "Save named charger tests and compare them side by side in History.",
-        "Tiny and offline: about 42 KB, no root, internet only for update checks."
+        "Tiny and offline: about 1.2 MB, no root, internet only for update checks."
       ]
     }
   ],
-  "catalogueVersion": 53,
+  "catalogueVersion": 54,
   "updated": "2026-12-29"
 }
