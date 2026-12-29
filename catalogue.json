@@ -149,17 +149,17 @@
       ]
     },
     {
-      "apkSizeBytes": 26486539,
+      "apkSizeBytes": 26490706,
       "category": "Media",
       "description": "In development — early build, free to try. Gx Galaxy is Carl's own game space. It gives your games a console-style lobby with cover art and live gauges, boosts a game before it opens, and follows you into the game with a floating bar of tools: a crosshair, FPS results, screen filters, recording, screenshots, mini tools and a mini companion. It works three ways — no root, Shizuku, or root — and every feature is honestly labelled for the way you use. The few things a phone simply cannot do are stated plainly in the app instead of being faked. Because it is still in development, some parts are rough, and some features need Shizuku or root.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.25/GxGalaxy.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.26/GxGalaxy.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gxgalaxy.png",
       "id": "gxgalaxy",
       "minAndroid": "8.0",
       "name": "Gx Galaxy",
       "package": "com.cjd.gxgalaxy",
       "screenshots": [],
-      "sha256": "253e7a28df03bf48dcda1be2f6ef3c273eaa219925198d9dc9f677bfed45c6b0",
+      "sha256": "b399378646fb33b0df8107cf4deb09cdddb9eb7bfbf51df13821250c5d54784f",
       "tagline": "Your own game space: boost, an in-game bar, and a console lobby. In development — early build, free to try.",
       "tutorial": [
         "Open Gx Galaxy and finish the short setup: your player name, the way in (no root, Shizuku, or root), and the permissions — each one says what it is for.",
@@ -168,10 +168,10 @@
         "In the game, open the bar from the floating icon or your edge swipe: the crosshair, chips, tools and panels are all there.",
         "After playing, check the Results and Career pages for your FPS, playtime and achievements."
       ],
-      "versionCode": 25,
-      "versionName": "0.25",
+      "versionCode": 26,
+      "versionName": "0.26",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy_Ad.mp4",
-      "whatsNew": "Theme fix: theme and accent changes return to the same page instead of Home, and Light mode picker buttons and wallpaper lobby are readable.",
+      "whatsNew": "Floating pill nav: new iOS-style floating rounded pill bottom navigation floats above the gesture bar with a sliding selected-tab indicator. Content clears the pill, splash covers the nav, and swipe, double-Back and theme same-screen behaviour are preserved. Full board redesign still to come.",
       "why": [
         "A real game space of your own: a landscape console lobby, a launch sequence that shows each boost step as it happens, and a result line with the memory that was really cleared.",
         "Tools while you play: an in-game bar and panels with a crosshair, FPS results with 1% and 5% lows, a Hunt Mode lens, recording and screenshots, and a mini companion who greets you by name.",
@@ -353,6 +353,6 @@
       ]
     }
   ],
-  "catalogueVersion": 73,
+  "catalogueVersion": 74,
   "updated": "2026-12-29"
 }
