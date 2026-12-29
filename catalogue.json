@@ -4,7 +4,7 @@
       "apkSizeBytes": 546213,
       "category": "Tools",
       "description": "Hatch opens ZIP, RAR and 7Z files even when your phone has very little space left. As each file comes out and is checked, the ZIP itself gets smaller, so space is freed while it works. Browse your archives, create new ZIPs with Fast, Normal or Maximum compression, and keep everything offline — only the optional update check uses internet.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.21/Hatch.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.22/Hatch.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/hatch-v3.png",
       "id": "ziijhayhatch",
       "minAndroid": "8.0",
@@ -16,7 +16,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-v018-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-v018-4.png"
       ],
-      "sha256": "768487ef8d53689d9c111579e0366f008c3aaf3f3f68c4ba4639096222c386c1",
+      "sha256": "d1416889bd8a9f5cd9516233bc5d270c8f79ceb16f5b1d6697841bf487b2bd3a",
       "tagline": "Extract. Browse. Explore.",
       "tutorial": [
         "Open Hatch by CJVFX. If you want to browse your folders inside the app, tap Allow on the file-access screen — or skip it and use the normal file picker.",
@@ -27,10 +27,10 @@
         "When it is done, tap Open Folder on the Done screen to see your files.",
         "One thing to know: while it opens, the ZIP itself slowly shrinks and is used up — that is how it saves space. If you want to keep the ZIP, turn on Keep my ZIP before you start."
       ],
-      "versionCode": 21,
-      "versionName": "0.21",
+      "versionCode": 22,
+      "versionName": "0.22",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.20/Hatch_Ad_Animated.mp4",
-      "whatsNew": "Layout fix: the last card no longer hides under the floating button and bottom nav when scrolled to the end.",
+      "whatsNew": "Floating pill nav: new iOS-style floating rounded pill bottom navigation floats above the gesture bar with a sliding selected-tab indicator. Content and the floating action button clear the pill, splash covers the nav, and swipe, double-Back and theme same-screen behaviour are preserved.",
       "why": [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
         "Made for phones with small storage: the app itself is tiny, and it keeps working in the background with a progress notification.",
@@ -353,6 +353,6 @@
       ]
     }
   ],
-  "catalogueVersion": 69,
+  "catalogueVersion": 70,
   "updated": "2026-12-29"
 }
