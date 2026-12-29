@@ -252,17 +252,19 @@
       ]
     },
     {
-      "apkSizeBytes": 128672,
+      "apkSizeBytes": 162733,
       "category": "Tools",
       "description": "InstallFix reads any APK, split set, or XAPK/APKS bundle — even 3+ GB files, streamed so your phone stays smooth — and names the exact cause behind Android's vague \"package appears to be invalid\": an incomplete download, missing splits, a broken signature, an app built for a newer Android or a different processor, low storage, a signature conflict, or a downgrade. One tap on Fix & Install runs the whole repair chain: assemble splits and bundles with OBB placement, re-sign broken signatures with an on-device key (with a clear warning), install silently via Shizuku or root when available, and verify the result. Progress runs in a notification with step-by-step status, and the completion notification offers Open app or View report. Honest limits: a corrupted download cannot be repaired (InstallFix shows the size and SHA-256 so you can compare and re-download), newer-Android or processor mismatches cannot be forced, and Play Protect blocks are explained, never silently bypassed.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.5/InstallFix.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.6/InstallFix.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/installfix.png",
       "id": "installfix",
       "minAndroid": "8.0",
       "name": "InstallFix by CJVFX",
       "package": "com.cjd.installfix",
-      "screenshots": [],
-      "sha256": "072226b995868423ddad6397c66fcd86076c45660e663a042a931b4aebe90b5b",
+      "screenshots": [
+        "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.6/InstallFix_v0.1.6_Screens.png"
+      ],
+      "sha256": "8012c5eb916d26da5ac312ffee10c5f4fa68ff105aa8d0c1a86440c674b814ee",
       "tagline": "Fix \"package appears to be invalid\" — then install it for you.",
       "tutorial": [
         "Tap Pick an APK (or open an APK file with InstallFix from your file manager). Split sets can be picked together; XAPK/APKS bundles work too.",
@@ -271,10 +273,10 @@
         "If the old app must be uninstalled first (signature conflict), InstallFix warns you about data loss and asks before doing anything.",
         "When it finishes, tap Open app or View report in the notification. Your install history stays on your phone."
       ],
-      "versionCode": 6,
-      "versionName": "0.1.5",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1/InstallFix_Demo.mp4",
-      "whatsNew": "New System / Light / Dark theme setting. Switching theme keeps your place in the flow, and Light mode contrast is fixed.",
+      "versionCode": 7,
+      "versionName": "0.1.6",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/installfix-v0.1.6/InstallFix_Ad_v0.1.6.mp4",
+      "whatsNew": "Board redesign: all 11 screens rebuilt (splash, Home, Package Picker, Diagnosis, Split Assembly, Repair Options, Install Method, progress ring, Completion, Report & Settings) with iOS-style floating pill nav and AMOLED design. All fix/install safety rules preserved.",
       "why": [
         "Know the real cause: Android hides many failures behind one vague message. InstallFix checks the zip structure, manifest, signature schemes, splits, processor and storage, and names the exact cause in plain language.",
         "One tap fixes everything it can: splits and bundles are assembled, OBB data placed, broken signatures re-signed with an on-device key, downgrade flags applied via Shizuku or root — each step shown live, failures fall through to the next fix, and the final report says what worked.",
@@ -349,6 +351,6 @@
       ]
     }
   ],
-  "catalogueVersion": 65,
+  "catalogueVersion": 66,
   "updated": "2026-12-29"
 }
