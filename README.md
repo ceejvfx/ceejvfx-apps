@@ -12,21 +12,47 @@ The easiest way to get everything: install **CJ Hub** first — it lists all the
 
 ---
 
-## <img src="images/cjhub-v2.png" alt="CJ Hub icon" width="48"> CJ Hub
+## <img src="images/cjhub-v3.png" alt="CJ Hub icon" width="48"> CJ Hub
 
 **All of CJVFX's apps in one place.**
 
+<p align="center"><img src="images/cjhub-banner-v2.png" alt="CJ Hub banner" width="100%"></p>
+
+<p align="center"><img src="images/screenshots/cjhub-v027-1.png" alt="CJ Hub screenshot 1" width="180"> <img src="images/screenshots/cjhub-v027-2.png" alt="CJ Hub screenshot 2" width="180"> <img src="images/screenshots/cjhub-v027-3.png" alt="CJ Hub screenshot 3" width="180"> <img src="images/screenshots/cjhub-v027-4.png" alt="CJ Hub screenshot 4" width="180"></p>
+
 CJ Hub is the front door: it lists every app, says what each one is for and why you need it, shows a step-by-step guide for each, and tells you when an update is ready — with the What's new notes before you download.
 
-**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.21/CJHub.apk)** · v0.21 · ~565 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.14/CJHub_Ad.mp4)
+**[Download CJHub.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.27/CJHub.apk)** · v0.27 · ~1.2 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.27/CJHub_Ad.mp4)
 
 ---
 
-## <img src="images/hatch-v2.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
+## <img src="images/ampcheck-v3.png" alt="AmpCheck icon" width="48"> AmpCheck by CJVFX
 
-<p align="center"><img src="images/hatch-banner.png" alt="Hatch by CJVFX banner" width="100%"></p>
+<p align="center"><img src="images/ampcheck-banner-v2.png" alt="AmpCheck banner" width="100%"></p>
 
-**Open big ZIP files, even with almost no free space.**
+<p align="center"><img src="images/screenshots/ampcheck-v021-1.png" alt="AmpCheck screenshot 1" width="180"> <img src="images/screenshots/ampcheck-v021-2.png" alt="AmpCheck screenshot 2" width="180"> <img src="images/screenshots/ampcheck-v021-3.png" alt="AmpCheck screenshot 3" width="180"> <img src="images/screenshots/ampcheck-v021-4.png" alt="AmpCheck screenshot 4" width="180"></p>
+
+**See how fast your phone is really charging.**
+
+AmpCheck by CJVFX shows your live battery current in mA on a smooth graph, with a watts estimate, battery level, voltage, temperature and health — real readings from your phone, or N/A when your phone does not report them. Nothing is invented.
+
+Why you need it:
+- Check if a charger or cable is really fast before you buy or sell it
+- Live mA graph with average, peak and lowest, not just a single number
+- Save named charger tests and compare them side by side in History
+- Invert Sign calibration for phones that report charging current backwards
+
+**[Download AmpCheck.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck.apk)** · v0.2.1 · ~1.2 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck_Ad.mp4)
+
+---
+
+## <img src="images/hatch-v3.png" alt="Hatch by CJVFX icon" width="48"> Hatch by CJVFX
+
+<p align="center"><img src="images/hatch-banner-v2.png" alt="Hatch by CJVFX banner" width="100%"></p>
+
+<p align="center"><img src="images/screenshots/hatch-v018-1.png" alt="Hatch screenshot 1" width="180"> <img src="images/screenshots/hatch-v018-2.png" alt="Hatch screenshot 2" width="180"> <img src="images/screenshots/hatch-v018-3.png" alt="Hatch screenshot 3" width="180"> <img src="images/screenshots/hatch-v018-4.png" alt="Hatch screenshot 4" width="180"></p>
+
+**Extract. Browse. Explore. Open big ZIP, RAR and 7Z files, even with almost no free space — and create ZIP archives too.**
 
 A normal extractor needs room for the ZIP *and* everything inside it at the same time. Hatch by CJVFX works the other way: as each file comes out and is checked, the ZIP itself gets smaller — so a 60 GB game ZIP no longer needs 120 GB free, only room for the largest single file inside.
 
@@ -36,15 +62,17 @@ Why you need it:
 - Can save files straight into a game's folder on newer Android, using root or Shizuku
 - Also lists what is inside 7z and RAR files, with a queue for opening several ZIPs one after another
 
-**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.14/Hatch.apk)** · v0.14 · ~540 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.7/Hatch_Ad.mp4)
+**[Download Hatch.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch.apk)** · v0.18 · ~525 KB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch_Ad.mp4)
 
 ---
 
-## <img src="images/pack-v2.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
+## <img src="images/pack-v3.png" alt="Pack by CJVFX icon" width="48"> Pack by CJVFX
 
-<p align="center"><img src="images/pack-banner.png" alt="Pack by CJVFX banner" width="100%"></p>
+<p align="center"><img src="images/pack-banner-v2.png" alt="Pack by CJVFX banner" width="100%"></p>
 
-**Pack a game's files into one shareable file — no re-downloading.**
+<p align="center"><img src="images/screenshots/pack-v019-1.png" alt="Pack screenshot 1" width="180"> <img src="images/screenshots/pack-v019-2.png" alt="Pack screenshot 2" width="180"> <img src="images/screenshots/pack-v019-3.png" alt="Pack screenshot 3" width="180"> <img src="images/screenshots/pack-v019-4.png" alt="Pack screenshot 4" width="180"></p>
+
+**Backup. Restore. Play. Pack a game's files into one shareable file — no re-downloading.**
 
 Pack by CJVFX takes a game's big folders (Android/data and Android/obb) and squeezes them into one pack file you can share with a friend or keep as a backup. On the other phone, it puts the files back in the right folders and checks every single one — so nobody has to download the whole game again.
 
@@ -54,15 +82,17 @@ Why you need it:
 - Reaches the game folders on newer Android with root or Shizuku, with a step-by-step guide inside the app
 - Backs up your current files before restoring, warns you if a pack was made for a different game version, and can split packs into parts for easy sharing
 
-**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.14/Pack.apk)** · v0.14 · ~536 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.7/Pack_Ad.mp4)
+**[Download Pack.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack.apk)** · v0.19 · ~1.15 MB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack_Ad.mp4)
 
 ---
 
-## <img src="images/ktask-v2.png" alt="K-Task by CJVFX icon" width="48"> K-Task by CJVFX
+## <img src="images/ktask-v3.png" alt="K-Task by CJVFX icon" width="48"> K-Task by CJVFX
 
-<p align="center"><img src="images/ktask-banner.png" alt="K-Task by CJVFX banner" width="100%"></p>
+<p align="center"><img src="images/ktask-banner-v2.png" alt="K-Task by CJVFX banner" width="100%"></p>
 
-**Put background apps to sleep and keep your phone fast.**
+<p align="center"><img src="images/screenshots/ktask-v020-1.png" alt="K-Task screenshot 1" width="180"> <img src="images/screenshots/ktask-v020-2.png" alt="K-Task screenshot 2" width="180"> <img src="images/screenshots/ktask-v020-3.png" alt="K-Task screenshot 3" width="180"> <img src="images/screenshots/ktask-v020-4.png" alt="K-Task screenshot 4" width="180"></p>
+
+**Hibernate. Save Battery. Boost Performance. Put background apps to sleep and keep your phone fast.**
 
 K-Task by CJVFX puts the apps you pick to sleep: tap Hibernate, and they stop completely — no background work, no battery drain — until you open them again. Every app carries a plain label — Recommended, No need to hibernate, or Hibernated — so you can see at a glance which apps are worth sleeping.
 
@@ -72,7 +102,7 @@ Why you need it:
 - Honest labels read from what your phone itself reports, never guessed — and with Root or Shizuku it also shows how much memory each running app is using
 - A Safe list keeps the apps you choose — your launcher, clock and messaging apps — from ever being put to sleep by accident
 
-**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.16/KTask.apk)** · v0.16 · ~508 KB · Android 8.0+ · [Watch the ad video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktask-v0.8/KTask_Ad.mp4)
+**[Download KTask.apk](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask.apk)** · v0.20 · ~930 KB · Android 8.0+ · [Watch the promo video](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask_Ad.mp4)
 
 ---
 
