@@ -218,18 +218,20 @@
       ]
     },
     {
-      "apkSizeBytes": 589361,
+      "apkSizeBytes": 605745,
       "category": "Productivity",
       "description": "Wake by CJVFX wakes you up at your stop. Save your stop once — from your current GPS location, a pin dropped on the map, or search by name — start a trip, and sleep. The app watches GPS quietly in the background, rarely while you are far and more often as you get close to save battery, and fires a full-screen wake alert over your lock screen inside your wake radius. The trip map shows C2 standing on the road at your stop with a flag, a real road route with turn-by-turn guidance, and offline maps you can download per place. Perfect for jeepney, bus, and train rides.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.34/Wake.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.35/Wake.apk",
       "downloadUrlFallback": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.31/Wake.apk",
-      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/wake.png",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/wake-v2.png",
       "id": "ziijhaywake",
       "minAndroid": "8.0",
       "name": "Wake by CJVFX",
       "package": "com.cjd.ziijhaywake",
-      "screenshots": [],
-      "sha256": "e5860e327a21f24a1ed5b4616ff62be7260245f2641281602bd83afb83d81160",
+      "screenshots": [
+        "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.35/Wake_v0.35_Screens.png"
+      ],
+      "sha256": "8b1c0391fa884f46c30585065df205dfd7d52f8828cbc3df6d957229965703a5",
       "tagline": "Wake up at your stop — sleep on the ride, never past it.",
       "tutorial": [
         "Save your stop: add a place from your current GPS location, drop a pin on the map, or search for it by name. Pick your wake radius — 500 m is a good default.",
@@ -238,10 +240,10 @@
         "Inside your wake radius, the full-screen alert fires over your lock screen. Tap I'm awake, or snooze for 2 more minutes if your stop is still a little further.",
         "Optional, in Settings: choose Vibration only, Sound only, or Both; pick your own wake sound; download offline maps around a place; or turn on the auto-start watch so trips start by themselves when you seem to be riding."
       ],
-      "versionCode": 34,
-      "versionName": "0.34",
-      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.12/Wake_Ad.mp4",
-      "whatsNew": "Theme fix: Light mode default violet accent no longer invisible, theme changes stay in Settings, and dialog buttons follow your accent.",
+      "versionCode": 35,
+      "versionName": "0.35",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.35/Wake_v035_Ad.mp4",
+      "whatsNew": "Board redesign: splash with orbiting pin, redesigned Home/Add Stop/Confirm Stop/Active Trip/Alarm/Missed Stop/Offline Maps/Settings, iOS-style floating pill bottom nav, AMOLED design, redrawn pin icon. Theme changes stay on the same screen.",
       "why": [
         "Never sleep past your stop again: save it once, start a trip, and the full-screen alarm wakes you inside your chosen radius — vibration, sound, or both, even your own wake sound.",
         "See the whole ride: the trip map (and a full-screen tappable map) shows C2 standing on the road at your stop with a flag, live distance, speed and ETA, and a real road route with turn-by-turn banner, steps and optional voice guidance. Honest note: the route is a driving-profile guide, so a jeepney or bus may take a slightly different road.",
@@ -347,6 +349,6 @@
       ]
     }
   ],
-  "catalogueVersion": 64,
+  "catalogueVersion": 65,
   "updated": "2026-12-29"
 }
