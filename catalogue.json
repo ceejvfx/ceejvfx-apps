@@ -4,7 +4,7 @@
       "apkSizeBytes": 546213,
       "category": "Tools",
       "description": "Hatch opens ZIP, RAR and 7Z files even when your phone has very little space left. As each file comes out and is checked, the ZIP itself gets smaller, so space is freed while it works. Browse your archives, create new ZIPs with Fast, Normal or Maximum compression, and keep everything offline — only the optional update check uses internet.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.20/Hatch.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.21/Hatch.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/hatch-v3.png",
       "id": "ziijhayhatch",
       "minAndroid": "8.0",
@@ -16,7 +16,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-v018-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/hatch-v018-4.png"
       ],
-      "sha256": "a3f8b3bdfa30e1e1a149c13ec35773dadeedef0c28b2515abcd4142883142cbf",
+      "sha256": "768487ef8d53689d9c111579e0366f008c3aaf3f3f68c4ba4639096222c386c1",
       "tagline": "Extract. Browse. Explore.",
       "tutorial": [
         "Open Hatch by CJVFX. If you want to browse your folders inside the app, tap Allow on the file-access screen — or skip it and use the normal file picker.",
@@ -27,10 +27,10 @@
         "When it is done, tap Open Folder on the Done screen to see your files.",
         "One thing to know: while it opens, the ZIP itself slowly shrinks and is used up — that is how it saves space. If you want to keep the ZIP, turn on Keep my ZIP before you start."
       ],
-      "versionCode": 20,
-      "versionName": "0.20",
+      "versionCode": 21,
+      "versionName": "0.21",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.20/Hatch_Ad_Animated.mp4",
-      "whatsNew": "Theme fix: changing Theme or Dark Mode now stays on the same tab and scroll position instead of returning Home, the Dark Mode switch no longer reverts your pick, and Light mode is fully readable across screens, dialogs and navigation.",
+      "whatsNew": "Layout fix: the last card no longer hides under the floating button and bottom nav when scrolled to the end.",
       "why": [
         "A 60 GB game ZIP no longer needs 120 GB free. Only the largest single file inside needs room.",
         "Made for phones with small storage: the app itself is tiny, and it keeps working in the background with a progress notification.",
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "apkSizeBytes": 960705,
+      "apkSizeBytes": 964801,
       "category": "Productivity",
       "description": "K-Task by CJVFX puts the apps you pick to sleep so they stop using battery and memory in the background until you open them again. Premium AMOLED dashboard with a live memory gauge, real battery and RAM readings, App List with All/User/System, Running Apps, and Statistics from your real hibernate history. Works with Root, Shizuku, or No root. Every number is real or marked N/A.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.22/KTask.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.23/KTask.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ktask-v3.png",
       "id": "ktaskzj",
       "minAndroid": "8.0",
@@ -127,7 +127,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktask-v020-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ktask-v020-4.png"
       ],
-      "sha256": "420f7833e2f75086d81df9c55cd38134284a7630792deff278ed68e01798b120",
+      "sha256": "517e04f81bbf3f980c4f618ec3378aa5d2447854de195ed01c39835ee0766992",
       "tagline": "Hibernate. Save Battery. Boost Performance.",
       "tutorial": [
         "Open K-Task and pick the way in: Root if your phone is rooted, Shizuku if you use the Shizuku app, or No root. The app guides you through the one you pick.",
@@ -137,10 +137,10 @@
         "To wake an app, just open it like normal. A slept app stays asleep until you do.",
         "Long-press an app to mark it Safe so it is never slept, or to Kill it — Kill also removes it from Recents on Root and Shizuku."
       ],
-      "versionCode": 22,
-      "versionName": "0.22",
+      "versionCode": 23,
+      "versionName": "0.23",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.22/KTask_Ad_Animated.mp4",
-      "whatsNew": "Theme fix: theme changes keep your tab, scroll and open sections with no splash replay, and Light mode banners and heroes are fully readable.",
+      "whatsNew": "Layout fix: app rows no longer hide under the Hibernate bar, toasts sit above it, and status chips no longer clip at large font sizes.",
       "why": [
         "Apps that keep running in the background drain your battery and eat your memory. Sleeping them stops all of that until you open them again.",
         "No root needed: on a normal phone, K-Task opens each app's settings page and taps Force stop for you, one app at a time — the way Greenify's non-root mode works. Root and Shizuku work too, and are faster.",
@@ -180,10 +180,10 @@
       ]
     },
     {
-      "apkSizeBytes": 685201,
+      "apkSizeBytes": 689297,
       "category": "Tools",
       "description": "Dupe by CJVFX finds copies of the same file on your phone — even when one is called \"1. Example.mp3\" and the other \"Example.mp3\" — and removes the extra copies safely. Only exact copies count: the size, the contents and the name must match, so different songs that share a name are never marked, and identical contents under different names (icon packs, app assets) are left alone. A Clean names tab also removes track numbers and copy marks from many file names at once, with a preview before anything changes.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.24/Dupe.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.25/Dupe.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/dupe-v3.png",
       "id": "ziijhaydupe",
       "minAndroid": "8.0",
@@ -196,7 +196,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-4.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/dupe-v024-5.png"
       ],
-      "sha256": "526c668dd96a76d0cfd0f3a1681baceca2ef1ac8a6c8824a116017acae114f64",
+      "sha256": "c62557151f2310eebeefebc9dea35e4f2984d255d3821a532b9970af576d9742",
       "tagline": "Find and remove exact duplicate files. A cleaner storage. A smoother phone.",
       "tutorial": [
         "Open Dupe by CJVFX. The splash shows Start Scan — tap it, tap anywhere to skip to Home, or wait a moment.",
@@ -206,10 +206,10 @@
         "Tap Remove Selected or Delete Duplicates and confirm. In Normal mode on Android 11 and up, removed files go to the system trash first; Shizuku/Root removal is permanent.",
         "Clean names is one tap from Home, Results, History or Settings: preview old name to new name, tick what you want, collisions are skipped — nothing is overwritten."
       ],
-      "versionCode": 24,
-      "versionName": "0.24",
+      "versionCode": 25,
+      "versionName": "0.25",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.24/Dupe_Ad.mp4",
-      "whatsNew": "New board design: splash, Home Scan Files ring with Scan Scope, scanning screen with real percent, Results with Select All, Group Details with safety shield, History in bottom nav. Theme changes stay on same screen/scroll, light mode readable. Safety unchanged: only same name AND same contents count, one copy always stays.",
+      "whatsNew": "Layout fix: Scan Files ring text now shows in full, content no longer hides under the floating bottom nav on any tab, nav labels and top bar fit at any font size.",
       "why": [
         "Copies pile up quietly: the same song downloaded twice, photos saved again and again. Dupe by CJVFX finds them by their contents, not their names, so \"1. Example.mp3\" and \"Example.mp3\" are caught as copies.",
         "Safe by design: only files with identical size, identical contents and the same name are marked. Different songs that share a name are different files, identical contents under different names are left alone, and one copy in every group always stays.",
@@ -314,7 +314,7 @@
       "apkSizeBytes": 1266604,
       "category": "Tools",
       "description": "AmpCheck by CJVFX shows your live battery current in mA on a smooth graph, with a watts estimate, battery level, voltage, temperature and health. Run the 60-second Charger Test to rate any charger or cable Weak, Normal or Fast, save named results, and compare them in History. It is tiny, works offline, and needs no root. Readings come from the phone battery sensor, so accuracy depends on the phone; phones that do not report current show an honest unsupported state.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.6/AmpCheck.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/ampcheck-v3.png",
       "id": "ampcheck",
       "minAndroid": "8.0",
@@ -326,7 +326,7 @@
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ampcheck-v021-3.png",
         "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/images/screenshots/ampcheck-v021-4.png"
       ],
-      "sha256": "5839fcba27a42550df2b0130cd6173b9385dc42bdebde69b9352de7f94230afc",
+      "sha256": "70c6b22243a07bda35010acf7b03c5a68f9e4bdaae38427fe94dc954ac6311e8",
       "tagline": "See how fast your phone is really charging.",
       "tutorial": [
         "Open AmpCheck and plug in your charger. Positive mA means charging; negative means the phone is using battery.",
@@ -335,10 +335,10 @@
         "Compare saved chargers and cables in History, and share a result as proof.",
         "If charging shows negative on your phone, turn on Invert sign in Settings."
       ],
-      "versionCode": 7,
-      "versionName": "0.2.5",
+      "versionCode": 8,
+      "versionName": "0.2.6",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.5/AmpCheck_Ad_Animated.mp4",
-      "whatsNew": "Theme fix: picking a theme stays in Settings at the same scroll instead of returning Home, and Light mode is fully readable on every screen and dialog. Root Battery Health kept.",
+      "whatsNew": "Layout fix: metric card labels and values now auto-fit instead of clipping on narrow screens and large font sizes.",
       "why": [
         "Check if a charger or cable is really fast before you buy or sell it.",
         "Live mA graph with average, peak and lowest, not just a single number.",
@@ -347,6 +347,6 @@
       ]
     }
   ],
-  "catalogueVersion": 63,
+  "catalogueVersion": 64,
   "updated": "2026-12-29"
 }
