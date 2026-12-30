@@ -351,8 +351,38 @@
         "Save named charger tests and compare them side by side in History.",
         "Tiny and offline: about 1.2 MB, no root, internet only for update checks."
       ]
+    },
+    {
+      "apkSizeBytes": 1598773,
+      "category": "Health",
+      "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging with barcode/photo/voice, smart budget meal suggestions, bodyweight training, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab.apk",
+      "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v1.png",
+      "id": "gainlab",
+      "minAndroid": "8.0",
+      "name": "GainLab by CJVFX",
+      "package": "com.cjd.gainlab",
+      "screenshots": [],
+      "sha256": "f013cef78bc1fd1f4bfcbace1ffe0cf9e28b0e145e5e885cec12bc812260b83d",
+      "tagline": "Eat. Train. Track. Gain.",
+      "tutorial": [
+        "Set up your profile: height, weight, goal, activity and meal budget.",
+        "Log every meal and snack; use search, barcode, photo estimate or voice.",
+        "Check kcal left on Home and tap What should I eat next for budget suggestions.",
+        "Train push/pull/legs 3-4x weekly and log weight weekly.",
+        "Weekly Report adjusts calories from your real weight trend."
+      ],
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
+      "whatsNew": "First release: full weight-gain companion with food/barcode/photo/voice logging, smart suggestions, training, progress, reminders, backup and animations everywhere.",
+      "why": [
+        "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
+        "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
+        "Private and offline-first; backup is a file you control. No prescription medicine recommendations."
+      ]
     }
   ],
-  "catalogueVersion": 79,
-  "updated": "2026-12-29T08:22:16Z"
+  "catalogueVersion": 80,
+  "updated": "2026-12-30T15:27:39Z"
 }
