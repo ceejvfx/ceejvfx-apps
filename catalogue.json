@@ -353,29 +353,29 @@
       ]
     },
     {
-      "apkSizeBytes": 838150,
+      "apkSizeBytes": 846342,
       "category": "Health",
       "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging with barcode/photo/voice, smart budget meal suggestions, bodyweight training, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.4/GainLab.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.5/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "fab0f8fae496bd8ab37893bd24dd1948b4643fcf1ddc718631f9a7a0b2cc43e2",
+      "sha256": "8da9f8cc7a049a9ea04ba86699684f0dc37f2df1a655356ae81a7c271e958521",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
-        "Log every meal and snack; use search, barcode, photo estimate or voice.",
+        "Meal notifications ask what you ate - tap Log, or log food anytime today. Tomorrow the list is fresh; History keeps previous days.",
+        "Sleep reminder 22:30 (7-9 hours): tap I'm sleeping, then I woke up in the morning.",
         "Check kcal left on Home and tap What should I eat next for budget suggestions.",
-        "Train push/pull/legs 3-4x weekly and log weight weekly.",
-        "Weekly Report adjusts calories from your real weight trend."
+        "Sunday weekly report: trend, adherence, prediction, adjustment and next-week plan."
       ],
-      "versionCode": 5,
-      "versionName": "0.1.4",
+      "versionCode": 6,
+      "versionName": "0.1.5",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "Type the food name only: online results load automatically with product pictures (cached, generated fallback), local foods now have generated food photos, tap a result and adjust grams with arrows/typed number or optional nutrition adjust. No typing calories needed.",
+      "whatsNew": "Meal notifications ask ano kinain mo (Log/Snooze actions), sleep 22:30 reminder with recommended 7-9 hours plus I'm sleeping/I woke up sleep logging, daily list resets tomorrow with History kept, and a full weekly report: trend, calories/protein adherence, sleep/CR/training, prediction, calorie adjustment and next-week plan (Sunday 19:30 notification).",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -383,6 +383,6 @@
       ]
     }
   ],
-  "catalogueVersion": 83,
+  "catalogueVersion": 84,
   "updated": "2026-12-31"
 }
