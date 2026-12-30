@@ -353,29 +353,30 @@
       ]
     },
     {
-      "apkSizeBytes": 1224417,
+      "apkSizeBytes": 1412999,
       "category": "Health",
-      "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging with barcode/photo/voice, smart budget meal suggestions, bodyweight training, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.6/GainLab.apk",
+      "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging with barcode/photo/voice, pantry inventory with quantity and expiry, smart budget meal suggestions from what is at home, bodyweight training with warm-up and cool-down, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.7/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "bba382712d1a5f36fd8917ffbbff557e2002d938df4e8e1159cf5fd2bf1bdfe5",
+      "sha256": "6a123d2e1273904f0a05d79a39e7f6c137246399d0e40fc1de00919966067496",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
-        "Log every meal and snack; use search, barcode, photo estimate or voice.",
-        "Check kcal left on Home and tap What should I eat next for budget suggestions.",
-        "Train push/pull/legs 3-4x weekly and log weight weekly.",
+        "Add items at home in Pantry & Grocery with quantity and expiry.",
+        "Log every meal and snack; use search, barcode, photo estimate or voice. Logging deducts pantry stock.",
+        "Check kcal left on Home and tap What should I eat next for suggestions from your pantry and budget.",
+        "Train push/pull/legs 3-4x weekly: warm-up first, cool-down stretching after. Log weight weekly.",
         "Weekly Report adjusts calories from your real weight trend."
       ],
-      "versionCode": 7,
-      "versionName": "0.1.6",
+      "versionCode": 8,
+      "versionName": "0.1.7",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "Workout tutorials for all 15 exercises (generated mannequin diagrams, no people/video, steps/breathing/mistakes/easier-harder), daily recommendation (ano kain/workout/sleep), meal notifications follow up every 30 minutes until you log or skip, and oras kinain saved/shown/editable per food log. Includes v0.1.5 meal/sleep notifications, daily reset + History, weekly report.",
+      "whatsNew": "English only everywhere (screens, recommendations, notifications). Warm-up before every workout and cool-down stretching after, with generated step diagrams, checklists, 3-minute timer and skip. Pantry inventory: items at home with quantity and expiry, use-first alerts, logging food deducts pantry servings, cook-from-what-you-have recommendations, and a grocery list based on stock (in stock / low / out).",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -383,6 +384,6 @@
       ]
     }
   ],
-  "catalogueVersion": 85,
+  "catalogueVersion": 86,
   "updated": "2026-12-31"
 }
