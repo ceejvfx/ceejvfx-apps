@@ -353,17 +353,17 @@
       ]
     },
     {
-      "apkSizeBytes": 476387,
+      "apkSizeBytes": 838150,
       "category": "Health",
       "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging with barcode/photo/voice, smart budget meal suggestions, bodyweight training, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.3/GainLab.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.4/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "73b4734f577ee1f371a757c29d981b5532688335410132da34ce6a3186309da3",
+      "sha256": "fab0f8fae496bd8ab37893bd24dd1948b4643fcf1ddc718631f9a7a0b2cc43e2",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
@@ -372,10 +372,10 @@
         "Train push/pull/legs 3-4x weekly and log weight weekly.",
         "Weekly Report adjusts calories from your real weight trend."
       ],
-      "versionCode": 4,
-      "versionName": "0.1.3",
+      "versionCode": 5,
+      "versionName": "0.1.4",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "Quantity arrow steppers + typed amount in real units (g/ml/pc/cups), presets and live kcal; no slider. Plus generated artwork (no people/crops), one-tap Quick Add, live search, combo suggestions, scan-first barcode.",
+      "whatsNew": "Type the food name only: online results load automatically with product pictures (cached, generated fallback), local foods now have generated food photos, tap a result and adjust grams with arrows/typed number or optional nutrition adjust. No typing calories needed.",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -383,6 +383,6 @@
       ]
     }
   ],
-  "catalogueVersion": 82,
-  "updated": "2026-12-30T16:13:12Z"
+  "catalogueVersion": 83,
+  "updated": "2026-12-31"
 }
