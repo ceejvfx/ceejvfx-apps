@@ -353,17 +353,17 @@
       ]
     },
     {
-      "apkSizeBytes": 472291,
+      "apkSizeBytes": 476387,
       "category": "Health",
       "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging with barcode/photo/voice, smart budget meal suggestions, bodyweight training, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.2/GainLab.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.3/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "99fbb99dad61ec771c0e64739abc6c8007f5f4ad9ab278bc739f538921ec26a6",
+      "sha256": "73b4734f577ee1f371a757c29d981b5532688335410132da34ce6a3186309da3",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
@@ -372,10 +372,10 @@
         "Train push/pull/legs 3-4x weekly and log weight weekly.",
         "Weekly Report adjusts calories from your real weight trend."
       ],
-      "versionCode": 3,
-      "versionName": "0.1.2",
+      "versionCode": 4,
+      "versionName": "0.1.3",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "Original generated artwork (no people, no board crops), redrawn icon, nav clearance, and easy-use: auto meal by time, one-tap Quick Add, + Add on every food, live search, add-whole-combo suggestions, scan-first barcode, 1-minute onboarding.",
+      "whatsNew": "Quantity arrow steppers + typed amount in real units (g/ml/pc/cups), presets and live kcal; no slider. Plus generated artwork (no people/crops), one-tap Quick Add, live search, combo suggestions, scan-first barcode.",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -383,6 +383,6 @@
       ]
     }
   ],
-  "catalogueVersion": 81,
-  "updated": "2026-12-30T16:11:42Z"
+  "catalogueVersion": 82,
+  "updated": "2026-12-30T16:13:12Z"
 }
