@@ -356,14 +356,14 @@
       "apkSizeBytes": 1421191,
       "category": "Health",
       "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging in any practical unit (teaspoon, tablespoon, spoon, cup, glass, bowl, plate, bottle, can, pack, slice, piece, handful, scoop, ladle, serving, grams, ml) with food-specific defaults and live conversion, barcode/photo/voice logging, pantry inventory with quantity and expiry, smart budget meal suggestions from what is at home, bodyweight training with warm-up and cool-down, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.8/GainLab.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.9/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "0e9ca712d23823410d8bc1170d76dab6f8e05a52842dbf8f052b63cff24d6da8",
+      "sha256": "33ba85273bc98e8be88881021ae1e42f88f2f397257ab26ceaaf34903783776c",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
@@ -374,10 +374,10 @@
         "Train push/pull/legs 3-4x weekly: warm-up first, cool-down stretching after. Log weight weekly.",
         "Weekly Report adjusts calories from your real weight trend."
       ],
-      "versionCode": 9,
-      "versionName": "0.1.8",
+      "versionCode": 10,
+      "versionName": "0.1.9",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "All practical quantity units: teaspoon, tablespoon, spoon, cup, glass, bowl, plate, bottle, can, pack, slice, piece, handful, scoop, ladle, serving, grams and ml. Best choices for each food come first, with arrow steppers, typed exact amounts, unit presets and live conversion to grams, servings and macros. Works for local foods, online/barcode results, custom foods and pantry stock; logging deducts pantry stock in its own unit. English only.",
+      "whatsNew": "Ladle unit included with English-only label: rice 1 ladle is about 100 g, soup 1 ladle is about 120 g, and ulam 1 ladle is about 80 g. All practical quantity units remain available: teaspoon, tablespoon, spoon, cup, glass, bowl, plate, bottle, can, pack, slice, piece, handful, scoop, ladle, serving, grams and ml, with food-specific defaults, arrow steppers, typed exact amounts, presets and live conversion to grams, servings and macros.",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -385,6 +385,6 @@
       ]
     }
   ],
-  "catalogueVersion": 87,
+  "catalogueVersion": 88,
   "updated": "2026-12-31"
 }
