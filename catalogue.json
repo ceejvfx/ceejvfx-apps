@@ -356,14 +356,14 @@
       "apkSizeBytes": 1433479,
       "category": "Health",
       "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging in any practical unit (teaspoon, tablespoon, spoon, cup, glass, bowl, plate, bottle, can, pack, slice, piece, handful, scoop, ladle, serving, grams, ml) with food-specific defaults and live conversion, barcode/photo/voice logging, pantry inventory with quantity and expiry, smart budget meal suggestions from what is at home, bodyweight training with warm-up and cool-down, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.2.2/GainLab.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.3.0/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "417f534271c219dff479e51065950d43b6ed1fb818c7e04e2f17b48204ff5f9f",
+      "sha256": "d3188fd5ef2b46ca2a9a9f77153f25099498b7610c8dfef0e414c47454e13329",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
@@ -374,10 +374,10 @@
         "Train push/pull/legs 3-4x weekly: warm-up first, cool-down stretching after. Log weight weekly.",
         "Weekly Report adjusts calories from your real weight trend."
       ],
-      "versionCode": 13,
-      "versionName": "0.2.2",
+      "versionCode": 14,
+      "versionName": "0.3.0",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "Context-aware quantity units: GainLab detects food type and shows only relevant units - drink glass/bottle/ml/cup, soda plus can, canned food can/grams/spoon, pack foods pack/bowl/plate, rice cup/bowl/plate/ladle, soup bowl/ladle/cup, spread tablespoon/teaspoon/spoon, powder tablespoon/scoop/pack/glass/ml, piece and slice foods piece/slice first. Custom and pantry units rebuild by name. Includes meal labels and in-place edit/delete with Undo from v0.2.1.",
+      "whatsNew": "Simpler UI: bottom navigation is now Home, Log, Progress, More. Home has 2 cards only - today ring with Log food, and Meals today with quick actions. Log starts with search and Quick add; Browse all foods is collapsed until Show. Progress shows one section at a time with milestones collapsed. More is a short grouped list with Plans inside. Fewer cards, less text, fewer taps; all features remain reachable.",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -385,6 +385,6 @@
       ]
     }
   ],
-  "catalogueVersion": 91,
+  "catalogueVersion": 92,
   "updated": "2026-12-31"
 }
