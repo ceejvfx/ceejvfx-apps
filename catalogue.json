@@ -356,14 +356,14 @@
       "apkSizeBytes": 1433479,
       "category": "Health",
       "description": "GainLab by CJVFX is a personalized weight-gain companion: calorie and protein targets from your real profile, Filipino food logging in any practical unit (teaspoon, tablespoon, spoon, cup, glass, bowl, plate, bottle, can, pack, slice, piece, handful, scoop, ladle, serving, grams, ml) with food-specific defaults and live conversion, barcode/photo/voice logging, pantry inventory with quantity and expiry, smart budget meal suggestions from what is at home, bodyweight training with warm-up and cool-down, progress graph and photos, reminders, and weekly calorie adjustment from your real weight trend.",
-      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.2.1/GainLab.apk",
+      "downloadUrl": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.2.2/GainLab.apk",
       "icon": "https://raw.githubusercontent.com/ceejvfx/ceejvfx-apps/main/icons/gainlab-v2.png",
       "id": "gainlab",
       "minAndroid": "8.0",
       "name": "GainLab by CJVFX",
       "package": "com.cjd.gainlab",
       "screenshots": [],
-      "sha256": "c3c142ae5c01f6ae5a5d4e1a7a827f18c4b152b628ee62a19c7d1a704e5c9876",
+      "sha256": "417f534271c219dff479e51065950d43b6ed1fb818c7e04e2f17b48204ff5f9f",
       "tagline": "Eat. Train. Track. Gain.",
       "tutorial": [
         "Set up your profile: height, weight, goal, activity and meal budget.",
@@ -374,10 +374,10 @@
         "Train push/pull/legs 3-4x weekly: warm-up first, cool-down stretching after. Log weight weekly.",
         "Weekly Report adjusts calories from your real weight trend."
       ],
-      "versionCode": 12,
-      "versionName": "0.2.1",
+      "versionCode": 13,
+      "versionName": "0.2.2",
       "video": "https://github.com/ceejvfx/ceejvfx-apps/releases/download/gainlab-v0.1.0/GainLab_Ad.mp4",
-      "whatsNew": "Edit/delete duplicate fixed: every food entry has a Breakfast/Lunch/Dinner/Snack meal label and stable ID; tap to edit name, move meal label, change time and servings in place with live calorie/macro rescaling and exact pantry restore/re-deduct; delete with 8-second Undo restores entry, calories and pantry. Weight, workout, pantry, photo and water logs also edit/delete with Undo and recalculation.",
+      "whatsNew": "Context-aware quantity units: GainLab detects food type and shows only relevant units - drink glass/bottle/ml/cup, soda plus can, canned food can/grams/spoon, pack foods pack/bowl/plate, rice cup/bowl/plate/ladle, soup bowl/ladle/cup, spread tablespoon/teaspoon/spoon, powder tablespoon/scoop/pack/glass/ml, piece and slice foods piece/slice first. Custom and pantry units rebuild by name. Includes meal labels and in-place edit/delete with Undo from v0.2.1.",
       "why": [
         "Built for hard gainers: surplus targets, calorie-dense Filipino foods and peso-per-kcal ranking.",
         "No guesswork: missing calories/protein, budget and pantry drive the next-meal suggestion.",
@@ -385,6 +385,6 @@
       ]
     }
   ],
-  "catalogueVersion": 90,
+  "catalogueVersion": 91,
   "updated": "2026-12-31"
 }
